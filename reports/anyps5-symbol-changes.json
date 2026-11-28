@@ -1,95 +1,18 @@
 {
-  "added": 4,
+  "added": 0,
   "baseline_only": false,
-  "changed_source_classifications": 16,
+  "changed_source_classifications": 1,
   "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-  "previous_source_sha": "0bd27b85c0c575a60f66aabb212292c235a8b7d3",
+  "previous_source_sha": "ae0df0e03e09fa51428de24226042f46d738521d",
   "removed": 0,
-  "samples_added": [
-    {
-      "library": "libc",
-      "nid": "F3iBmLgmvLQ"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "9TTwjMvgXlU"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "JJkKGvRmxbg"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "fSpaVZBOIq8"
-    }
-  ],
+  "samples_added": [],
   "samples_changed": [
     {
       "library": "libscenkwebkit",
-      "nid": "++j2h+QO22w"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "56Wsrmx3txk"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "Acl7E8U+V44"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "GciZ5UdsizU"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "JqN5MQOaJVs"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "MffI7wLS6TM"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "NRUy9MCPBJI"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "UX5VJ/OZdTg"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "cKaXv3V+n+k"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "e4I+fGvwugs"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "o1Tw6r1096E"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "ocD3Wh0yT1E"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "spOa93PWZk8"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "tbhRqP+K/1c"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "trYWw7dUt9Y"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "yPRGiJGWA/4"
+      "nid": "6ePLnfc4Qgo"
     }
   ],
   "samples_removed": [],
   "schema_version": 1,
-  "source_sha": "ae0df0e03e09fa51428de24226042f46d738521d"
+  "source_sha": "06f1befb6521ae45cdd3b9d20ea9ec54c00d73a2"
 }

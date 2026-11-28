@@ -732,8 +732,8 @@
     "libscenkwebkit": {
       "assembly_definition_unvalidated": 402,
       "declaration_without_visible_definition": 1,
-      "definition_nonthrowing_unvalidated": 4355,
-      "definition_throwing": 6831,
+      "definition_nonthrowing_unvalidated": 4356,
+      "definition_throwing": 6830,
       "explicit_alias_no_visible_definition": 475
     },
     "libscenkwebkitrequirements": {
@@ -1395,12 +1395,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "ae0df0e03e09fa51428de24226042f46d738521d",
+  "source_sha": "06f1befb6521ae45cdd3b9d20ea9ec54c00d73a2",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 138,
-    "definition_nonthrowing_unvalidated": 20719,
-    "definition_throwing": 19600,
+    "definition_nonthrowing_unvalidated": 20720,
+    "definition_throwing": 19599,
     "explicit_alias_no_visible_definition": 5050
   }
 }
