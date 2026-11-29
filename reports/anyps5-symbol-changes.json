@@ -1,91 +1,13 @@
 {
-  "added": 11,
+  "added": 0,
   "baseline_only": false,
-  "changed_source_classifications": 8,
+  "changed_source_classifications": 0,
   "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-  "previous_source_sha": "06f1befb6521ae45cdd3b9d20ea9ec54c00d73a2",
+  "previous_source_sha": "9d8f60b234dcd1e076363dc519beb0525ba8a380",
   "removed": 0,
-  "samples_added": [
-    {
-      "library": "libscelibressl",
-      "nid": "0P0djX74bM4"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "9Lrkt9L1ipA"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "H/lxkOiAKPg"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "aR8Js7IRUxk"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "cDwvekDMrS4"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "eoIzpMqAi+I"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "lq6WS/wn8hU"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "oszuiDZI79U"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "pWUlGiQNAUM"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "riZaW4c4t+A"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "ub2bJGOlm/A"
-    }
-  ],
-  "samples_changed": [
-    {
-      "library": "libscelibressl",
-      "nid": "1ryrjfs/7+w"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "3sV9ityMP2k"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "4oFlV7MHOPY"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "85KJaKnQnO4"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "E+YXPxOv2go"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "QC8THHPY2CQ"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "XBDBPt6CqB0"
-    },
-    {
-      "library": "libscelibressl",
-      "nid": "xKZJwCWMqow"
-    }
-  ],
+  "samples_added": [],
+  "samples_changed": [],
   "samples_removed": [],
   "schema_version": 1,
-  "source_sha": "9d8f60b234dcd1e076363dc519beb0525ba8a380"
+  "source_sha": "6f6f6c8e6b22276f783cbb451b444b70620abad7"
 }
