@@ -4,15 +4,15 @@
     "anyps5_declarations_only": 138,
     "anyps5_explicit_alias_records": 5050,
     "anyps5_export_registration_verified": null,
-    "anyps5_public_source_proposals": 20487,
-    "anyps5_symbol_observations": 45918,
+    "anyps5_public_source_proposals": 20498,
+    "anyps5_symbol_observations": 45929,
     "anyps5_withheld_names": 74,
-    "last_refresh_utc": "2026-11-28T23:43:01+00:00",
+    "last_refresh_utc": "2026-11-29T07:30:57+00:00",
     "overlap_publication_safe": false,
     "pr_complete": false,
     "pr_errors": 45,
-    "pr_scanned": 2086,
-    "pr_total": 2131,
+    "pr_scanned": 2098,
+    "pr_total": 2143,
     "source_320_canonical_auto_changes": 0,
     "source_320_conflicts_quarantined": 10728,
     "source_320_files": 275,
@@ -127,7 +127,7 @@
     "strictly_verified_names": 39966,
     "unnamed_or_withheld": 266953
   },
-  "generated_at_utc": "2026-11-28T23:43:01+00:00",
+  "generated_at_utc": "2026-11-29T07:30:57+00:00",
   "libraries": [
     {
       "anyps5_assembly_unvalidated": 0,
@@ -2379,8 +2379,8 @@
       "anyps5_explicit_alias_without_visible_definition": 0,
       "anyps5_main_definitions": 5,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 435,
-      "anyps5_source_throwing": 122,
+      "anyps5_source_nonthrowing_unvalidated": 447,
+      "anyps5_source_throwing": 121,
       "conflicted": 0,
       "firmware_13_60": 414,
       "historical_only": 0,
@@ -2457,8 +2457,8 @@
       "anyps5_explicit_alias_without_visible_definition": 0,
       "anyps5_main_definitions": 5,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 435,
-      "anyps5_source_throwing": 122,
+      "anyps5_source_nonthrowing_unvalidated": 447,
+      "anyps5_source_throwing": 121,
       "conflicted": 0,
       "firmware_13_60": 0,
       "historical_only": 399,
@@ -20794,26 +20794,99 @@
     "strict_qualified_unique_nids": 9158
   },
   "recent_changes": {
-    "added": 0,
+    "added": 11,
     "baseline_only": false,
-    "changed_source_classifications": 1,
+    "changed_source_classifications": 8,
     "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-    "previous_source_sha": "ae0df0e03e09fa51428de24226042f46d738521d",
+    "previous_source_sha": "06f1befb6521ae45cdd3b9d20ea9ec54c00d73a2",
     "removed": 0,
-    "samples_added": [],
+    "samples_added": [
+      {
+        "library": "libscelibressl",
+        "nid": "0P0djX74bM4"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "9Lrkt9L1ipA"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "H/lxkOiAKPg"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "aR8Js7IRUxk"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "cDwvekDMrS4"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "eoIzpMqAi+I"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "lq6WS/wn8hU"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "oszuiDZI79U"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "pWUlGiQNAUM"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "riZaW4c4t+A"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "ub2bJGOlm/A"
+      }
+    ],
     "samples_changed": [
       {
-        "library": "libscenkwebkit",
-        "nid": "6ePLnfc4Qgo"
+        "library": "libscelibressl",
+        "nid": "1ryrjfs/7+w"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "3sV9ityMP2k"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "4oFlV7MHOPY"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "85KJaKnQnO4"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "E+YXPxOv2go"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "QC8THHPY2CQ"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "XBDBPt6CqB0"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "xKZJwCWMqow"
       }
     ],
     "samples_removed": [],
     "schema_version": 1,
-    "source_sha": "06f1befb6521ae45cdd3b9d20ea9ec54c00d73a2"
+    "source_sha": "9d8f60b234dcd1e076363dc519beb0525ba8a380"
   },
   "schema_version": 1,
   "source_revisions": {
-    "anyps5_main": "06f1befb6521ae45cdd3b9d20ea9ec54c00d73a2",
+    "anyps5_main": "9d8f60b234dcd1e076363dc519beb0525ba8a380",
     "ps5_320": "b2a77c09cd71c01f34c790cfbe98c751a13262ad"
   },
   "trends": [
@@ -21363,6 +21436,16 @@
       "indexed": 314038,
       "observed_at_utc": "2026-11-28T23:43:01+00:00",
       "open_pr_scanned": 2086,
+      "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
+      "qualified_unique_nids": 10749,
+      "strictly_verified_names": 39966
+    },
+    {
+      "anyps5_commit": "9d8f60b234dcd1e076363dc519beb0525ba8a380",
+      "anyps5_main_matches": 19758,
+      "indexed": 314038,
+      "observed_at_utc": "2026-11-29T07:30:57+00:00",
+      "open_pr_scanned": 2098,
       "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
       "qualified_unique_nids": 10749,
       "strictly_verified_names": 39966
