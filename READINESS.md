@@ -2,7 +2,7 @@
 
 **What is this?** An auditable export-name catalogue and AnyPS5 stub research tracker. An export record is **not** a working function, and the inventory is much larger than the eligible system-library stub backlog.
 
-**Last refresh:** 2026-11-29T17:54:58+00:00 · **AnyPS5 main:** [6f6f6c8e6b22](https://github.com/boykopovar/AnyPS5/commit/6f6f6c8e6b22276f783cbb451b444b70620abad7)
+**Last refresh:** 2026-11-30T00:20:49+00:00 · **AnyPS5 main:** [b3856362f3ea](https://github.com/boykopovar/AnyPS5/commit/b3856362f3ea4f709259c0d46d17c23c56c3d48f)
 
 ## At a glance
 
@@ -51,10 +51,10 @@
 
 ### Open PR coverage
 
-`██████████████████████` **2,105 / 2,151 (97.9%)** current open PR heads indexed.
+`██████████████████████` **2,134 / 2,180 (97.9%)** current open PR heads indexed.
 
 **Partial:** 46 PR heads remain. Scheduled runs accumulate SHA-keyed observations.
-Cache hits: 1,945 · newly scanned: 161 · failed checks: 45.
+Cache hits: 2,038 · newly scanned: 96 · failed checks: 46.
 **Before submitting a stub PR, still run a final exact overlap review against current main and all open PRs.**
 
 ## Automatically imported AnyPS5 source evidence

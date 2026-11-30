@@ -1,18 +1,18 @@
 {
   "generated_from": {
-    "anyps5_main_commit": "6f6f6c8e6b22276f783cbb451b444b70620abad7",
+    "anyps5_main_commit": "b3856362f3ea4f709259c0d46d17c23c56c3d48f",
     "anyps5_open_prs": {
       "method": "Current PR heads cached by SHA with post-scan re-enumeration; missing/truncated patches, missing additions counts and GitHub's 3000-file cap fail closed. APS5_VABI and literal APS5_EXPORT identities are provisional reservations, not exhaustive symbol absence.",
-      "open_pr_cache_expired_or_closed": 153,
-      "open_pr_cached": 1945,
+      "open_pr_cache_expired_or_closed": 67,
+      "open_pr_cached": 2038,
       "open_pr_coverage_complete": false,
-      "open_pr_errors": 45,
-      "open_pr_newly_scanned": 161,
-      "open_pr_scanned": 2105,
-      "open_pr_snapshot_stable": false,
-      "open_pr_stale_heads_invalidated": 1,
+      "open_pr_errors": 46,
+      "open_pr_newly_scanned": 96,
+      "open_pr_scanned": 2134,
+      "open_pr_snapshot_stable": true,
+      "open_pr_stale_heads_invalidated": 0,
       "open_pr_symbol_coverage_complete": false,
-      "open_pr_total": 2151,
+      "open_pr_total": 2180,
       "open_pr_unscanned": 46
     },
     "catalog_manifest_counts": {
@@ -23,7 +23,7 @@
       "unresolved_or_withheld_names": 266953,
       "withheld_names": 2
     },
-    "generated_at_utc": "2026-11-29T17:54:58+00:00",
+    "generated_at_utc": "2026-11-30T00:20:49+00:00",
     "upstream_sync": "source-scanned"
   },
   "inventory": {
@@ -7191,12 +7191,12 @@
     "anyps5_main_tracked_unique_nids_live": 19751,
     "auto_imported_catalog_matching_proposals": 72,
     "auto_imported_public_source_name_proposals": 20498,
-    "external_source_evidence_records": 44502,
+    "external_source_evidence_records": 44494,
     "fully_validated_saved_snapshot": 0,
     "locally_generated_saved_snapshot": 963,
     "main_nonthrowing_definition_record_matches": 3405,
     "main_throwing_marker_record_matches": 4735,
-    "new_upstream_nid_candidates_for_review": 23763,
+    "new_upstream_nid_candidates_for_review": 23762,
     "published_upstream_saved_snapshot": 0,
     "qualified_library_nid_records_recomputed": 13395,
     "qualified_records_outside_strict_rehash_gate": 1966,
