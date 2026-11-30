@@ -2,7 +2,7 @@
 
 **What is this?** An auditable export-name catalogue and AnyPS5 stub research tracker. An export record is **not** a working function, and the inventory is much larger than the eligible system-library stub backlog.
 
-**Last refresh:** 2026-11-30T00:20:49+00:00 · **AnyPS5 main:** [b3856362f3ea](https://github.com/boykopovar/AnyPS5/commit/b3856362f3ea4f709259c0d46d17c23c56c3d48f)
+**Last refresh:** 2026-11-30T13:45:13+00:00 · **AnyPS5 main:** [2af8e79edfe1](https://github.com/boykopovar/AnyPS5/commit/2af8e79edfe1163888cc9054c3b906a5289247ed)
 
 ## At a glance
 
@@ -33,8 +33,8 @@
 | Statically prepared (saved) | 963 | Historical offline gates |
 | Fully validated (saved) | 0 | Historical build/runtime validation only |
 | **Present in AnyPS5 main source (live)** | **19,758** | Matched and rehashed library/NID/name in current upstream main; separate from qualified backlog |
-| With NotImplemented marker (live) | 10,371 | Source-level placeholder, not working behaviour |
-| With nonthrowing C ABI body (live) | 9,387 | No matching NotImplemented marker; **not** necessarily a tested implementation |
+| With NotImplemented marker (live) | 10,337 | Source-level placeholder, not working behaviour |
+| With nonthrowing C ABI body (live) | 9,421 | No matching NotImplemented marker; **not** necessarily a tested implementation |
 
 **Qualification correction:** the saved report listed 10,750, while the filtered count is 10,749 (difference +1 from saved). Separately, 7,119 named records need strict name/NID/status evidence review. These must not be silently promoted. The old `published to AnyPS5 = 0` is an **archived snapshot** and must not be treated as the current upstream count.
 
@@ -43,23 +43,23 @@
 | Evidence | Count | Meaning |
 |---|---:|---|
 | **Catalogued names present on merged AnyPS5 main** | **19,758 records / 19,751 unique NIDs** | **Live source evidence**, not the saved 0-counter |
-| Marked throwing/unimplemented | 10,371 | NotImplemented marker is visible in body |
-| Other nonthrowing source definitions | 9,387 | A source body exists; not necessarily correct, wired up or validated |
+| Marked throwing/unimplemented | 10,337 | NotImplemented marker is visible in body |
+| Other nonthrowing source definitions | 9,421 | A source body exists; not necessarily correct, wired up or validated |
 | Qualified NIDs also in main source | 8,140 | Potential existing coverage |
 | Additional qualified NIDs seen in open-PR additions | 585 | Possible reservations, not yet merged |
 | Qualified NIDs not observed by scans | 2,024 | **Not proof of no overlap** |
 
 ### Open PR coverage
 
-`██████████████████████` **2,134 / 2,180 (97.9%)** current open PR heads indexed.
+`██████████████████████` **2,147 / 2,186 (98.2%)** current open PR heads indexed.
 
-**Partial:** 46 PR heads remain. Scheduled runs accumulate SHA-keyed observations.
-Cache hits: 2,038 · newly scanned: 96 · failed checks: 46.
+**Partial:** 39 PR heads remain. Scheduled runs accumulate SHA-keyed observations.
+Cache hits: 1,938 · newly scanned: 209 · failed checks: 39.
 **Before submitting a stub PR, still run a final exact overlap review against current main and all open PRs.**
 
 ## Automatically imported AnyPS5 source evidence
 
-**20,498** public source-name proposals are available in the [review queue](reports/upstream-source-candidates.jsonl); **72** correspond to unnamed identities already in this firmware catalogue.
+**20,511** public source-name proposals are available in the [review queue](reports/upstream-source-candidates.jsonl); **72** correspond to unnamed identities already in this firmware catalogue.
 
 The proposed name, NID and source location are searchable, but the name is **not independently verified against firmware**, nor are ABI or behaviour confirmed. Publication-filtered strings are not promoted. [NID-only review queue](reports/upstream-review-queue.jsonl).
 

@@ -2,17 +2,17 @@
   "automation_health": {
     "anyps5_assembly_definition_records": 411,
     "anyps5_declarations_only": 138,
-    "anyps5_explicit_alias_records": 5050,
+    "anyps5_explicit_alias_records": 5045,
     "anyps5_export_registration_verified": null,
-    "anyps5_public_source_proposals": 20498,
-    "anyps5_symbol_observations": 45929,
+    "anyps5_public_source_proposals": 20511,
+    "anyps5_symbol_observations": 45937,
     "anyps5_withheld_names": 74,
-    "last_refresh_utc": "2026-11-30T00:20:49+00:00",
+    "last_refresh_utc": "2026-11-30T13:45:13+00:00",
     "overlap_publication_safe": false,
     "pr_complete": false,
-    "pr_errors": 46,
-    "pr_scanned": 2134,
-    "pr_total": 2180,
+    "pr_errors": 39,
+    "pr_scanned": 2147,
+    "pr_total": 2186,
     "source_320_canonical_auto_changes": 0,
     "source_320_conflicts_quarantined": 10728,
     "source_320_files": 275,
@@ -127,7 +127,7 @@
     "strictly_verified_names": 39966,
     "unnamed_or_withheld": 266953
   },
-  "generated_at_utc": "2026-11-30T00:20:49+00:00",
+  "generated_at_utc": "2026-11-30T13:45:13+00:00",
   "libraries": [
     {
       "anyps5_assembly_unvalidated": 0,
@@ -214,8 +214,8 @@
       "anyps5_explicit_alias_without_visible_definition": 475,
       "anyps5_main_definitions": 8807,
       "anyps5_open_pr_matches_partial": 1,
-      "anyps5_source_nonthrowing_unvalidated": 4356,
-      "anyps5_source_throwing": 6830,
+      "anyps5_source_nonthrowing_unvalidated": 4398,
+      "anyps5_source_throwing": 6795,
       "conflicted": 0,
       "firmware_13_60": 15665,
       "historical_only": 3274,
@@ -475,8 +475,8 @@
       "anyps5_explicit_alias_without_visible_definition": 24,
       "anyps5_main_definitions": 558,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 184,
-      "anyps5_source_throwing": 587,
+      "anyps5_source_nonthrowing_unvalidated": 186,
+      "anyps5_source_throwing": 586,
       "conflicted": 0,
       "firmware_13_60": 4439,
       "historical_only": 1007,
@@ -681,11 +681,11 @@
     {
       "anyps5_assembly_unvalidated": 1,
       "anyps5_declarations_without_definitions": 4,
-      "anyps5_explicit_alias_without_visible_definition": 502,
+      "anyps5_explicit_alias_without_visible_definition": 497,
       "anyps5_main_definitions": 11,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 826,
-      "anyps5_source_throwing": 370,
+      "anyps5_source_nonthrowing_unvalidated": 832,
+      "anyps5_source_throwing": 364,
       "conflicted": 0,
       "firmware_13_60": 2688,
       "historical_only": 0,
@@ -1594,8 +1594,8 @@
       "anyps5_explicit_alias_without_visible_definition": 654,
       "anyps5_main_definitions": 48,
       "anyps5_open_pr_matches_partial": 2,
-      "anyps5_source_nonthrowing_unvalidated": 526,
-      "anyps5_source_throwing": 2309,
+      "anyps5_source_nonthrowing_unvalidated": 528,
+      "anyps5_source_throwing": 2307,
       "conflicted": 0,
       "firmware_13_60": 298,
       "historical_only": 557,
@@ -2379,8 +2379,8 @@
       "anyps5_explicit_alias_without_visible_definition": 0,
       "anyps5_main_definitions": 5,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 447,
-      "anyps5_source_throwing": 121,
+      "anyps5_source_nonthrowing_unvalidated": 448,
+      "anyps5_source_throwing": 120,
       "conflicted": 0,
       "firmware_13_60": 414,
       "historical_only": 0,
@@ -2405,8 +2405,8 @@
       "anyps5_explicit_alias_without_visible_definition": 60,
       "anyps5_main_definitions": 0,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 533,
-      "anyps5_source_throwing": 92,
+      "anyps5_source_nonthrowing_unvalidated": 534,
+      "anyps5_source_throwing": 91,
       "conflicted": 0,
       "firmware_13_60": 412,
       "historical_only": 0,
@@ -2457,8 +2457,8 @@
       "anyps5_explicit_alias_without_visible_definition": 0,
       "anyps5_main_definitions": 5,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 447,
-      "anyps5_source_throwing": 121,
+      "anyps5_source_nonthrowing_unvalidated": 448,
+      "anyps5_source_throwing": 120,
       "conflicted": 0,
       "firmware_13_60": 0,
       "historical_only": 399,
@@ -4051,7 +4051,7 @@
       "anyps5_explicit_alias_without_visible_definition": 0,
       "anyps5_main_definitions": 37,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 70,
+      "anyps5_source_nonthrowing_unvalidated": 75,
       "anyps5_source_throwing": 24,
       "conflicted": 0,
       "firmware_13_60": 168,
@@ -8189,8 +8189,8 @@
       "anyps5_explicit_alias_without_visible_definition": 9,
       "anyps5_main_definitions": 28,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 10,
-      "anyps5_source_throwing": 29,
+      "anyps5_source_nonthrowing_unvalidated": 11,
+      "anyps5_source_throwing": 28,
       "conflicted": 0,
       "firmware_13_60": 27,
       "historical_only": 7,
@@ -9964,8 +9964,8 @@
       "anyps5_explicit_alias_without_visible_definition": 0,
       "anyps5_main_definitions": 11,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 12,
-      "anyps5_source_throwing": 4,
+      "anyps5_source_nonthrowing_unvalidated": 13,
+      "anyps5_source_throwing": 3,
       "conflicted": 0,
       "firmware_13_60": 0,
       "historical_only": 20,
@@ -20782,8 +20782,8 @@
   "readiness": {
     "abi_verified_live": null,
     "anyps5_main_definition_matches": 19758,
-    "anyps5_nonthrowing_body": 9387,
-    "anyps5_throwing_marker": 10371,
+    "anyps5_nonthrowing_body": 9421,
+    "anyps5_throwing_marker": 10337,
     "build_verified_live": null,
     "fully_implemented_live": null,
     "open_pr_qualified_partial": 585,
@@ -20794,21 +20794,324 @@
     "strict_qualified_unique_nids": 9158
   },
   "recent_changes": {
-    "added": 0,
+    "added": 18,
     "baseline_only": false,
-    "changed_source_classifications": 0,
+    "changed_source_classifications": 47,
     "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-    "previous_source_sha": "6f6f6c8e6b22276f783cbb451b444b70620abad7",
-    "removed": 0,
-    "samples_added": [],
-    "samples_changed": [],
-    "samples_removed": [],
+    "previous_source_sha": "b3856362f3ea4f709259c0d46d17c23c56c3d48f",
+    "removed": 10,
+    "samples_added": [
+      {
+        "library": "libscegnmdriver",
+        "nid": "+b54JN11IWA"
+      },
+      {
+        "library": "libscegnmdriver",
+        "nid": "/1lptnm29/g"
+      },
+      {
+        "library": "libscegnmdriver",
+        "nid": "DyE1akA+7/4"
+      },
+      {
+        "library": "libscegnmdriver",
+        "nid": "Q/dLg6RZ/mQ"
+      },
+      {
+        "library": "libscegnmdriver",
+        "nid": "zuB4mMrcrgw"
+      },
+      {
+        "library": "libscejsc",
+        "nid": "kJMmiVBgn+8"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "3U6LaAPhYHU"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "HU24Y1+puVc"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "eyh+6lnwTzg"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "hMkgEL3uUt0"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "tlJ15eH13Gw"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "+XlTNkSyRc8"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "KSK2EkW/nJc"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "RjUg1JuixB4"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "dQMsQoDH86A"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "pLTQ4kqIT/w"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "q6R/M/rRJn4"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "zFEMjWXElLc"
+      }
+    ],
+    "samples_changed": [
+      {
+        "library": "libsceagc",
+        "nid": "LxJpbFsnIaY"
+      },
+      {
+        "library": "libsceaudiodec.native",
+        "nid": "wPZSJibBFsw"
+      },
+      {
+        "library": "libsceicu",
+        "nid": "U1TYrSQPuP8"
+      },
+      {
+        "library": "libsceicu",
+        "nid": "y1J+mDVmvmk"
+      },
+      {
+        "library": "libscejsc",
+        "nid": "04XvCW/DZys"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "RQAKLp0Nd98"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "BnruKX0EqpU"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "+feeFP8Y2+c"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "+uRH8ci2Zu8"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "0jIcJu0tb+o"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "0lqDXuBdOxs"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "3tolGFkslb4"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "45z6WoZYP/A"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "55QR+rnq6FI"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "97UFbB1wPXs"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "CziCQrOhJ60"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "D8uS+3LygrY"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "EgErBK3HZNc"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "GJsL9usTdig"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "JAEgKfRXTnY"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "JFg1otUfi+Q"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "JIHFGaq4brI"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "Jub+F7uGS58"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "Khlt38metko"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "McQdg5+JTcc"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "NB5lJxGW9Ro"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "NTLwhm+Wfk8"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "PAp/xS1m7bI"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "QoItjQ1VB1E"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "ReAKpCiSdJg"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "UjUPSlx8Hzc"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "WrVbuRtQ9CM"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "Xadpbt8wQXo"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "a0bksb5xlc8"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "c4qOBt1+nO8"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "f4eEnzXZCuk"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "hmpkWEqMGME"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "hon3yzBLbh8"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "lfWRbhGF/vQ"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "m38rIXXKp48"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "pY1NNqZbJ+4"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "qpi9pgZKF5g"
+      },
+      {
+        "library": "libscenkwebkit",
+        "nid": "viIZ4QRZU9Q"
+      },
+      {
+        "library": "libscevrtracker",
+        "nid": "gkGuO9dd57M"
+      },
+      {
+        "library": "libwebrtc",
+        "nid": "GWi5IQnAj1M"
+      },
+      {
+        "library": "libwebrtc",
+        "nid": "WMz6vJsYVLk"
+      },
+      {
+        "library": "libwebrtc",
+        "nid": "aBCj2qvygWY"
+      }
+    ],
+    "samples_removed": [
+      {
+        "library": "libscelibcinternal",
+        "nid": "7OCTkL2oWyg"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "EotFWA04cPE"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "OgS9iU+9nQU"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "PuO53u6zpUA"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "RZNgWBMy0OE"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "U54NBtdj6UY"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "djHbPE+TFIo"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "j7e7EQBD6ZA"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "log6zy2C9iQ"
+      },
+      {
+        "library": "libscelibcinternal",
+        "nid": "yURvYOcwSuk"
+      }
+    ],
     "schema_version": 1,
-    "source_sha": "b3856362f3ea4f709259c0d46d17c23c56c3d48f"
+    "source_sha": "2af8e79edfe1163888cc9054c3b906a5289247ed"
   },
   "schema_version": 1,
   "source_revisions": {
-    "anyps5_main": "b3856362f3ea4f709259c0d46d17c23c56c3d48f",
+    "anyps5_main": "2af8e79edfe1163888cc9054c3b906a5289247ed",
     "ps5_320": "b2a77c09cd71c01f34c790cfbe98c751a13262ad"
   },
   "trends": [
@@ -21388,6 +21691,16 @@
       "indexed": 314038,
       "observed_at_utc": "2026-11-30T00:20:49+00:00",
       "open_pr_scanned": 2134,
+      "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
+      "qualified_unique_nids": 10749,
+      "strictly_verified_names": 39966
+    },
+    {
+      "anyps5_commit": "2af8e79edfe1163888cc9054c3b906a5289247ed",
+      "anyps5_main_matches": 19758,
+      "indexed": 314038,
+      "observed_at_utc": "2026-11-30T13:45:13+00:00",
+      "open_pr_scanned": 2147,
       "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
       "qualified_unique_nids": 10749,
       "strictly_verified_names": 39966
