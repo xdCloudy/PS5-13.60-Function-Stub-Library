@@ -2,7 +2,7 @@
 
 All figures come from the canonical inventory and generated source observations. A known function is not necessarily a working function.
 
-**Last refresh:** 2026-11-30T13:45:13+00:00 (scheduled polling, not instantaneous).
+**Last refresh:** 2026-12-01T05:50:23+00:00 (scheduled polling, not instantaneous).
 
 ## A. Discovery
 
@@ -835,8 +835,8 @@ All figures come from the canonical inventory and generated source observations.
 
 ### AnyPS5 changes since the previous revision
 
-Previous SHA: b3856362f3ea4f709259c0d46d17c23c56c3d48f
-Added identities: 18; removed: 10; changed source classifications: 47.
+Previous SHA: 2af8e79edfe1163888cc9054c3b906a5289247ed
+Added identities: 0; removed: 0; changed source classifications: 0.
 These values do not verify implementation changes or runtime behaviour.
 
 ## D. Ownership classifications
@@ -903,9 +903,9 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Signal | Value |
 |---|---|
-| last refresh utc | 2026-11-30T13:45:13+00:00 |
-| pr scanned | 2,147 |
-| pr total | 2,186 |
+| last refresh utc | 2026-12-01T05:50:23+00:00 |
+| pr scanned | 2,207 |
+| pr total | 2,246 |
 | pr complete | 0 |
 | pr errors | 39 |
 | anyps5 symbol observations | 45,937 |
@@ -929,7 +929,6 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Observed at (UTC) | Indexed | Strictly verified names | AnyPS5 main source matches | Open PR heads scanned |
 |---|---:|---:|---:|---:|
-| 2026-11-22T19:44:41+00:00 | 314,038 | 39,966 | 19,722 | 1,852 |
 | 2026-11-23T01:47:19+00:00 | 314,038 | 39,966 | 19,725 | 2,214 |
 | 2026-11-23T12:48:59+00:00 | 314,038 | 39,966 | 19,746 | 2,496 |
 | 2026-11-24T02:16:39+00:00 | 314,038 | 39,966 | 19,746 | 2,544 |
@@ -949,6 +948,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | 2026-11-29T17:54:58+00:00 | 314,038 | 39,966 | 19,758 | 2,105 |
 | 2026-11-30T00:20:49+00:00 | 314,038 | 39,966 | 19,758 | 2,134 |
 | 2026-11-30T13:45:13+00:00 | 314,038 | 39,966 | 19,758 | 2,147 |
+| 2026-12-01T05:50:23+00:00 | 314,038 | 39,966 | 19,758 | 2,207 |
 
 ### Coverage denominators
 
