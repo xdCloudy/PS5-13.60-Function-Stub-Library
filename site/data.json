@@ -7,12 +7,12 @@
     "anyps5_public_source_proposals": 20511,
     "anyps5_symbol_observations": 45937,
     "anyps5_withheld_names": 74,
-    "last_refresh_utc": "2026-12-01T05:50:23+00:00",
+    "last_refresh_utc": "2026-12-02T02:36:09+00:00",
     "overlap_publication_safe": false,
     "pr_complete": false,
-    "pr_errors": 39,
-    "pr_scanned": 2207,
-    "pr_total": 2246,
+    "pr_errors": 40,
+    "pr_scanned": 2295,
+    "pr_total": 2336,
     "source_320_canonical_auto_changes": 0,
     "source_320_conflicts_quarantined": 10728,
     "source_320_files": 275,
@@ -127,7 +127,7 @@
     "strictly_verified_names": 39966,
     "unnamed_or_withheld": 266953
   },
-  "generated_at_utc": "2026-12-01T05:50:23+00:00",
+  "generated_at_utc": "2026-12-02T02:36:09+00:00",
   "libraries": [
     {
       "anyps5_assembly_unvalidated": 0,
@@ -20798,17 +20798,17 @@
     "baseline_only": false,
     "changed_source_classifications": 0,
     "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-    "previous_source_sha": "2af8e79edfe1163888cc9054c3b906a5289247ed",
+    "previous_source_sha": "75b480e9c78ea1f13a7079f8f8457b990ea9f28d",
     "removed": 0,
     "samples_added": [],
     "samples_changed": [],
     "samples_removed": [],
     "schema_version": 1,
-    "source_sha": "75b480e9c78ea1f13a7079f8f8457b990ea9f28d"
+    "source_sha": "68d65e6b14a098a87a057fd36e19a76400793cd1"
   },
   "schema_version": 1,
   "source_revisions": {
-    "anyps5_main": "75b480e9c78ea1f13a7079f8f8457b990ea9f28d",
+    "anyps5_main": "68d65e6b14a098a87a057fd36e19a76400793cd1",
     "ps5_320": "b2a77c09cd71c01f34c790cfbe98c751a13262ad"
   },
   "trends": [
@@ -21408,6 +21408,16 @@
       "indexed": 314038,
       "observed_at_utc": "2026-12-01T05:50:23+00:00",
       "open_pr_scanned": 2207,
+      "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
+      "qualified_unique_nids": 10749,
+      "strictly_verified_names": 39966
+    },
+    {
+      "anyps5_commit": "68d65e6b14a098a87a057fd36e19a76400793cd1",
+      "anyps5_main_matches": 19758,
+      "indexed": 314038,
+      "observed_at_utc": "2026-12-02T02:36:09+00:00",
+      "open_pr_scanned": 2295,
       "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
       "qualified_unique_nids": 10749,
       "strictly_verified_names": 39966
