@@ -1,13 +1,42 @@
 {
-  "added": 0,
+  "added": 7,
   "baseline_only": false,
   "changed_source_classifications": 0,
   "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-  "previous_source_sha": "75b480e9c78ea1f13a7079f8f8457b990ea9f28d",
+  "previous_source_sha": "68d65e6b14a098a87a057fd36e19a76400793cd1",
   "removed": 0,
-  "samples_added": [],
+  "samples_added": [
+    {
+      "library": "libsceposixforwebkit",
+      "nid": "ZJj5L2Spzx4"
+    },
+    {
+      "library": "libscevideorecording",
+      "nid": "4PhMnmubZyU"
+    },
+    {
+      "library": "libscevideorecording",
+      "nid": "K+PIGeeJVKM"
+    },
+    {
+      "library": "libscevideorecording",
+      "nid": "L2Vynmt/Llo"
+    },
+    {
+      "library": "libscevideorecording",
+      "nid": "VkFV8GQzrAY"
+    },
+    {
+      "library": "libscevideorecording",
+      "nid": "ccIHRFuXcIY"
+    },
+    {
+      "library": "libscevideorecording",
+      "nid": "ojBVoANd/zM"
+    }
+  ],
   "samples_changed": [],
   "samples_removed": [],
   "schema_version": 1,
-  "source_sha": "68d65e6b14a098a87a057fd36e19a76400793cd1"
+  "source_sha": "d0658b67a831b13e3f188b0ec24558ad6f594ec6"
 }

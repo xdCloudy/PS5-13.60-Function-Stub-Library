@@ -1,19 +1,19 @@
 {
   "generated_from": {
-    "anyps5_main_commit": "68d65e6b14a098a87a057fd36e19a76400793cd1",
+    "anyps5_main_commit": "d0658b67a831b13e3f188b0ec24558ad6f594ec6",
     "anyps5_open_prs": {
       "method": "Current PR heads cached by SHA with post-scan re-enumeration; missing/truncated patches, missing additions counts and GitHub's 3000-file cap fail closed. APS5_VABI and literal APS5_EXPORT identities are provisional reservations, not exhaustive symbol absence.",
-      "open_pr_cache_expired_or_closed": 124,
-      "open_pr_cached": 2083,
+      "open_pr_cache_expired_or_closed": 142,
+      "open_pr_cached": 2153,
       "open_pr_coverage_complete": false,
-      "open_pr_errors": 40,
-      "open_pr_newly_scanned": 213,
-      "open_pr_scanned": 2295,
-      "open_pr_snapshot_stable": false,
-      "open_pr_stale_heads_invalidated": 1,
+      "open_pr_errors": 42,
+      "open_pr_newly_scanned": 207,
+      "open_pr_scanned": 2360,
+      "open_pr_snapshot_stable": true,
+      "open_pr_stale_heads_invalidated": 0,
       "open_pr_symbol_coverage_complete": false,
-      "open_pr_total": 2336,
-      "open_pr_unscanned": 41
+      "open_pr_total": 2402,
+      "open_pr_unscanned": 42
     },
     "catalog_manifest_counts": {
       "firmware-13.60": 302338,
@@ -23,7 +23,7 @@
       "unresolved_or_withheld_names": 266953,
       "withheld_names": 2
     },
-    "generated_at_utc": "2026-12-02T02:36:09+00:00",
+    "generated_at_utc": "2026-12-03T02:21:56+00:00",
     "upstream_sync": "source-scanned"
   },
   "inventory": {
@@ -7190,13 +7190,13 @@
     "anyps5_main_tracked_source_records_live": 19758,
     "anyps5_main_tracked_unique_nids_live": 19751,
     "auto_imported_catalog_matching_proposals": 72,
-    "auto_imported_public_source_name_proposals": 20511,
-    "external_source_evidence_records": 45049,
+    "auto_imported_public_source_name_proposals": 20518,
+    "external_source_evidence_records": 45051,
     "fully_validated_saved_snapshot": 0,
     "locally_generated_saved_snapshot": 963,
     "main_nonthrowing_definition_record_matches": 3433,
     "main_throwing_marker_record_matches": 4707,
-    "new_upstream_nid_candidates_for_review": 24311,
+    "new_upstream_nid_candidates_for_review": 24313,
     "published_upstream_saved_snapshot": 0,
     "qualified_library_nid_records_recomputed": 13395,
     "qualified_records_outside_strict_rehash_gate": 1966,
@@ -7209,7 +7209,7 @@
     "source_names_withheld_by_safety_filter": 74,
     "statically_prepared_saved_snapshot": 963,
     "strictly_rehashed_qualified_unique_nids": 9158,
-    "upstream_source_definitions_seen": 41210,
+    "upstream_source_definitions_seen": 41217,
     "verified_catalog_identity_main_source_matches": 19758
   }
 }

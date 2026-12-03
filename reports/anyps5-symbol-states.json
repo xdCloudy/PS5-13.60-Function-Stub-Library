@@ -4,7 +4,7 @@
   "explicit_export_alias_records": 5045,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 45937,
+  "observed_library_nid_records": 45944,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -942,7 +942,7 @@
       "explicit_alias_no_visible_definition": 7
     },
     "libsceposixforwebkit": {
-      "definition_nonthrowing_unvalidated": 50,
+      "definition_nonthrowing_unvalidated": 51,
       "definition_throwing": 2,
       "explicit_alias_no_visible_definition": 2
     },
@@ -1269,7 +1269,7 @@
       "explicit_alias_no_visible_definition": 2
     },
     "libscevideorecording": {
-      "definition_throwing": 1
+      "definition_throwing": 7
     },
     "libscevideorecording.native": {
       "definition_nonthrowing_unvalidated": 1,
@@ -1395,12 +1395,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "68d65e6b14a098a87a057fd36e19a76400793cd1",
+  "source_sha": "d0658b67a831b13e3f188b0ec24558ad6f594ec6",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 138,
-    "definition_nonthrowing_unvalidated": 20793,
-    "definition_throwing": 19550,
+    "definition_nonthrowing_unvalidated": 20794,
+    "definition_throwing": 19556,
     "explicit_alias_no_visible_definition": 5045
   }
 }
