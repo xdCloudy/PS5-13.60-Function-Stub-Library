@@ -4,7 +4,7 @@
   "explicit_export_alias_records": 5151,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 46395,
+  "observed_library_nid_records": 46431,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -13,7 +13,7 @@
     "libc": {
       "assembly_definition_unvalidated": 4,
       "declaration_without_visible_definition": 6,
-      "definition_nonthrowing_unvalidated": 2137,
+      "definition_nonthrowing_unvalidated": 2140,
       "definition_throwing": 8,
       "explicit_alias_no_visible_definition": 12
     },
@@ -48,13 +48,13 @@
     "libkernel": {
       "assembly_definition_unvalidated": 4,
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 788,
-      "definition_throwing": 25,
+      "definition_nonthrowing_unvalidated": 789,
+      "definition_throwing": 24,
       "explicit_alias_no_visible_definition": 1
     },
     "libkernel_sys": {
-      "definition_nonthrowing_unvalidated": 198,
-      "definition_throwing": 579,
+      "definition_nonthrowing_unvalidated": 200,
+      "definition_throwing": 577,
       "explicit_alias_no_visible_definition": 160
     },
     "libkernel_web": {
@@ -175,8 +175,8 @@
       "definition_nonthrowing_unvalidated": 6
     },
     "libsceaudiodec.native": {
-      "definition_nonthrowing_unvalidated": 13,
-      "definition_throwing": 3
+      "definition_nonthrowing_unvalidated": 15,
+      "definition_throwing": 1
     },
     "libsceaudiodeccpu": {
       "definition_nonthrowing_unvalidated": 8
@@ -525,8 +525,8 @@
       "definition_throwing": 10
     },
     "libscehttp2": {
-      "definition_nonthrowing_unvalidated": 47,
-      "definition_throwing": 25
+      "definition_nonthrowing_unvalidated": 49,
+      "definition_throwing": 23
     },
     "libscehttpcache": {
       "definition_nonthrowing_unvalidated": 20,
@@ -538,8 +538,8 @@
     },
     "libsceicu": {
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 566,
-      "definition_throwing": 2269,
+      "definition_nonthrowing_unvalidated": 597,
+      "definition_throwing": 2260,
       "explicit_alias_no_visible_definition": 621
     },
     "libsceidu": {
@@ -621,8 +621,8 @@
     "libscelibcinternal": {
       "assembly_definition_unvalidated": 1,
       "declaration_without_visible_definition": 4,
-      "definition_nonthrowing_unvalidated": 843,
-      "definition_throwing": 356,
+      "definition_nonthrowing_unvalidated": 856,
+      "definition_throwing": 351,
       "explicit_alias_no_visible_definition": 497
     },
     "libscelibressl": {
@@ -630,8 +630,8 @@
       "definition_throwing": 119
     },
     "libscelibressl3": {
-      "definition_nonthrowing_unvalidated": 355,
-      "definition_throwing": 72,
+      "definition_nonthrowing_unvalidated": 357,
+      "definition_throwing": 70,
       "explicit_alias_no_visible_definition": 370
     },
     "libscelogindialog": {
@@ -943,8 +943,8 @@
       "explicit_alias_no_visible_definition": 7
     },
     "libsceposixforwebkit": {
-      "definition_nonthrowing_unvalidated": 51,
-      "definition_throwing": 2,
+      "definition_nonthrowing_unvalidated": 52,
+      "definition_throwing": 4,
       "explicit_alias_no_visible_definition": 2
     },
     "libsceproprietaryvoicechathelperprx": {
@@ -1396,12 +1396,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "4061676335281ab2ee52b0a3473c6fa05d1aec46",
+  "source_sha": "ceaf7b3e9393405c361787ff6877a9bf10fb948d",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 138,
-    "definition_nonthrowing_unvalidated": 21068,
-    "definition_throwing": 19627,
+    "definition_nonthrowing_unvalidated": 21125,
+    "definition_throwing": 19606,
     "explicit_alias_no_visible_definition": 5151
   }
 }
