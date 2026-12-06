@@ -1,10 +1,10 @@
 {
   "assembly_definition_records": 411,
   "build_verified": null,
-  "explicit_export_alias_records": 5134,
+  "explicit_export_alias_records": 4952,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 46500,
+  "observed_library_nid_records": 46328,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -13,13 +13,13 @@
     "libc": {
       "assembly_definition_unvalidated": 4,
       "declaration_without_visible_definition": 6,
-      "definition_nonthrowing_unvalidated": 2185,
-      "definition_throwing": 9,
+      "definition_nonthrowing_unvalidated": 2197,
+      "definition_throwing": 7,
       "explicit_alias_no_visible_definition": 12
     },
     "libcairo": {
-      "definition_nonthrowing_unvalidated": 144,
-      "definition_throwing": 17
+      "definition_nonthrowing_unvalidated": 145,
+      "definition_throwing": 16
     },
     "libcprm": {
       "definition_throwing": 35,
@@ -67,9 +67,7 @@
       "explicit_alias_no_visible_definition": 23
     },
     "libpng16": {
-      "definition_nonthrowing_unvalidated": 2,
-      "definition_throwing": 244,
-      "explicit_alias_no_visible_definition": 182
+      "definition_nonthrowing_unvalidated": 246
     },
     "libreactnative.modules.vsh": {
       "definition_throwing": 83,
@@ -622,8 +620,8 @@
     "libscelibcinternal": {
       "assembly_definition_unvalidated": 1,
       "declaration_without_visible_definition": 4,
-      "definition_nonthrowing_unvalidated": 862,
-      "definition_throwing": 347,
+      "definition_nonthrowing_unvalidated": 880,
+      "definition_throwing": 329,
       "explicit_alias_no_visible_definition": 497
     },
     "libscelibressl": {
@@ -1398,12 +1396,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "f1462d3b07c671a9a73da09e39667806627c8a50",
+  "source_sha": "a4f61eed521cb83f234283e7769b0047bdb54434",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 138,
-    "definition_nonthrowing_unvalidated": 21326,
-    "definition_throwing": 19491,
-    "explicit_alias_no_visible_definition": 5134
+    "definition_nonthrowing_unvalidated": 21601,
+    "definition_throwing": 19226,
+    "explicit_alias_no_visible_definition": 4952
   }
 }
