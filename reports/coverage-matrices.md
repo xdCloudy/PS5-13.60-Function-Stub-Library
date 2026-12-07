@@ -2,7 +2,7 @@
 
 All figures come from the canonical inventory and generated source observations. A known function is not necessarily a working function.
 
-**Last refresh:** 2026-12-07T08:25:16+00:00 (scheduled polling, not instantaneous).
+**Last refresh:** 2026-12-07T22:55:32+00:00 (scheduled polling, not instantaneous).
 
 ## A. Discovery
 
@@ -69,7 +69,7 @@ All figures come from the canonical inventory and generated source observations.
 | SceVshShellUIBGLayer | 1,311 | 0 | 0 | 0 | 0 | 0 | 1,311 |
 | SystemNetHttp | 1,283 | 0 | 0 | 0 | 0 | 0 | 1,283 |
 | SceVshUserServiceWrapper | 1,272 | 0 | 0 | 0 | 0 | 0 | 1,272 |
-| libSceNpCommon | 1,199 | 652 | 1,187 | 1,026 | 444 | 582 | 12 |
+| libSceNpCommon | 1,199 | 652 | 1,187 | 1,026 | 444 | 0 | 12 |
 | SceVshShellUIVoiceAndAgent | 1,189 | 0 | 0 | 0 | 0 | 0 | 1,189 |
 | SystemWebServices | 1,100 | 0 | 0 | 0 | 0 | 0 | 1,100 |
 | libmonosgen | 1,087 | 0 | 937 | 796 | 0 | 0 | 150 |
@@ -823,9 +823,9 @@ All figures come from the canonical inventory and generated source observations.
 | qualified unique nids | 10,749 | Source-backed or canonical classification |
 | strict qualified unique nids | 9,158 | Source-backed or canonical classification |
 | anyps5 main definition matches | 19,758 | Source-backed or canonical classification |
-| anyps5 throwing marker | 10,182 | Source-backed or canonical classification |
-| anyps5 nonthrowing body | 9,576 | Source-backed or canonical classification |
-| open pr qualified partial | 584 | Source-backed or canonical classification |
+| anyps5 throwing marker | 10,159 | Source-backed or canonical classification |
+| anyps5 nonthrowing body | 9,599 | Source-backed or canonical classification |
+| open pr qualified partial | 2 | Source-backed or canonical classification |
 | snapshot locally prepared stubs | 963 | Saved snapshot, not live |
 | snapshot fully validated stubs | 0 | Saved snapshot, not live |
 | build verified live | unknown | Not measured; never inferred from source bodies |
@@ -835,8 +835,8 @@ All figures come from the canonical inventory and generated source observations.
 
 ### AnyPS5 changes since the previous revision
 
-Previous SHA: d219f17dda54609007d393a9c7a95e0e6579ebd1
-Added identities: 0; removed: 0; changed source classifications: 1.
+Previous SHA: f2cb1e3617fb27c2fe8d15d841766e160fb3479d
+Added identities: 28; removed: 18; changed source classifications: 69.
 These values do not verify implementation changes or runtime behaviour.
 
 ## D. Ownership classifications
@@ -859,6 +859,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | Library | Priority score | Qualified assessed | Unnamed | 3.20 name proposals |
 |---|---:|---:|---:|---:|
 | libSceJsc | 2,393 | 2,951 | 1,331 | 0 |
+| libSceNpCommon | 338 | 782 | 12 | 0 |
 | libSceIcu | 22 | 72 | 42 | 0 |
 | libSceSaveData | 8 | 8 | 18 | 0 |
 | libSceFontGs | 5 | 8 | 4 | 0 |
@@ -897,20 +898,19 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | ScePlayStationOrbisSpeech | 0 | 0 | 113 | 0 |
 | ScePlayStationPUI | 0 | 0 | 17,872 | 0 |
 | ScePlayStationPUIPlatform | 0 | 0 | 3 | 0 |
-| ScePlayStationSpeechSystemTts | 0 | 0 | 52 | 0 |
 
 ## F. Automation health
 
 | Signal | Value |
 |---|---|
-| last refresh utc | 2026-12-07T08:25:16+00:00 |
-| pr scanned | 1,497 |
-| pr total | 1,529 |
+| last refresh utc | 2026-12-07T22:55:32+00:00 |
+| pr scanned | 1,501 |
+| pr total | 1,533 |
 | pr complete | 0 |
 | pr errors | 32 |
-| anyps5 symbol observations | 46,368 |
+| anyps5 symbol observations | 46,378 |
 | anyps5 declarations only | 138 |
-| anyps5 explicit alias records | 4,952 |
+| anyps5 explicit alias records | 4,944 |
 | anyps5 assembly definition records | 411 |
 | anyps5 export registration verified | unknown |
 | source 320 files | 275 |
@@ -921,7 +921,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | source 320 review items | 10,846 |
 | source 320 canonical auto changes | 0 |
 | source 320 statuses | {"already_indexed_and_named": 28312, "ownership_review_required": 4868, "withheld": 118} |
-| anyps5 public source proposals | 21,035 |
+| anyps5 public source proposals | 21,053 |
 | anyps5 withheld names | 74 |
 | overlap publication safe | 0 |
 
@@ -929,7 +929,6 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Observed at (UTC) | Indexed | Strictly verified names | AnyPS5 main source matches | Open PR heads scanned |
 |---|---:|---:|---:|---:|
-| 2026-11-28T07:52:49+00:00 | 314,038 | 39,966 | 19,758 | 2,038 |
 | 2026-11-28T17:35:43+00:00 | 314,038 | 39,966 | 19,758 | 2,074 |
 | 2026-11-28T23:43:01+00:00 | 314,038 | 39,966 | 19,758 | 2,086 |
 | 2026-11-29T07:30:57+00:00 | 314,038 | 39,966 | 19,758 | 2,098 |
@@ -949,6 +948,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | 2026-12-06T17:55:04+00:00 | 314,038 | 39,966 | 19,758 | 1,556 |
 | 2026-12-07T00:15:52+00:00 | 314,038 | 39,966 | 19,758 | 1,572 |
 | 2026-12-07T08:25:16+00:00 | 314,038 | 39,966 | 19,758 | 1,497 |
+| 2026-12-07T22:55:32+00:00 | 314,038 | 39,966 | 19,758 | 1,501 |
 
 ### Coverage denominators
 

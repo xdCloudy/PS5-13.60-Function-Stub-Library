@@ -1,10 +1,10 @@
 {
   "assembly_definition_records": 411,
   "build_verified": null,
-  "explicit_export_alias_records": 4952,
+  "explicit_export_alias_records": 4944,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 46368,
+  "observed_library_nid_records": 46378,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -13,8 +13,8 @@
     "libc": {
       "assembly_definition_unvalidated": 4,
       "declaration_without_visible_definition": 6,
-      "definition_nonthrowing_unvalidated": 2215,
-      "definition_throwing": 7,
+      "definition_nonthrowing_unvalidated": 2232,
+      "definition_throwing": 8,
       "explicit_alias_no_visible_definition": 12
     },
     "libcairo": {
@@ -43,7 +43,8 @@
       "explicit_alias_no_visible_definition": 9
     },
     "libharfbuzz": {
-      "definition_nonthrowing_unvalidated": 38
+      "definition_nonthrowing_unvalidated": 37,
+      "definition_throwing": 1
     },
     "libkernel": {
       "assembly_definition_unvalidated": 4,
@@ -164,7 +165,8 @@
       "explicit_alias_no_visible_definition": 22
     },
     "libsceat9enc": {
-      "definition_throwing": 5
+      "definition_nonthrowing_unvalidated": 1,
+      "definition_throwing": 4
     },
     "libsceaudio3d": {
       "definition_nonthrowing_unvalidated": 33
@@ -438,8 +440,8 @@
       "definition_throwing": 8
     },
     "libscefreetypeol": {
-      "definition_nonthrowing_unvalidated": 73,
-      "definition_throwing": 25,
+      "definition_nonthrowing_unvalidated": 81,
+      "definition_throwing": 17,
       "explicit_alias_no_visible_definition": 91
     },
     "libscefreetypeoptol": {
@@ -538,9 +540,9 @@
     },
     "libsceicu": {
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 653,
-      "definition_throwing": 2219,
-      "explicit_alias_no_visible_definition": 604
+      "definition_nonthrowing_unvalidated": 658,
+      "definition_throwing": 2213,
+      "explicit_alias_no_visible_definition": 596
     },
     "libsceidu": {
       "definition_nonthrowing_unvalidated": 16,
@@ -576,7 +578,7 @@
       "explicit_alias_no_visible_definition": 3
     },
     "libscejemspace": {
-      "definition_throwing": 13
+      "definition_nonthrowing_unvalidated": 13
     },
     "libscejobmanager": {
       "definition_nonthrowing_unvalidated": 13
@@ -626,12 +628,12 @@
       "explicit_alias_no_visible_definition": 497
     },
     "libscelibressl": {
-      "definition_nonthrowing_unvalidated": 460,
-      "definition_throwing": 113
+      "definition_nonthrowing_unvalidated": 464,
+      "definition_throwing": 109
     },
     "libscelibressl3": {
-      "definition_nonthrowing_unvalidated": 397,
-      "definition_throwing": 53,
+      "definition_nonthrowing_unvalidated": 396,
+      "definition_throwing": 54,
       "explicit_alias_no_visible_definition": 370
     },
     "libscelogindialog": {
@@ -705,8 +707,8 @@
       "explicit_alias_no_visible_definition": 8
     },
     "libscenetctl": {
-      "definition_nonthrowing_unvalidated": 46,
-      "definition_throwing": 63,
+      "definition_nonthrowing_unvalidated": 47,
+      "definition_throwing": 62,
       "explicit_alias_no_visible_definition": 8
     },
     "libscenetctlap": {
@@ -760,7 +762,7 @@
       "definition_throwing": 87
     },
     "libscenpcppwebapi": {
-      "definition_nonthrowing_unvalidated": 1891,
+      "definition_nonthrowing_unvalidated": 1892,
       "definition_throwing": 1
     },
     "libscenpentitlementaccess": {
@@ -1117,7 +1119,8 @@
       "definition_throwing": 7
     },
     "libscesystemlogger2game": {
-      "definition_throwing": 2
+      "definition_nonthrowing_unvalidated": 1,
+      "definition_throwing": 1
     },
     "libscesystemlogger2nativequeueclient": {
       "definition_nonthrowing_unvalidated": 9,
@@ -1125,8 +1128,8 @@
       "explicit_alias_no_visible_definition": 1
     },
     "libscesystemservice": {
-      "definition_nonthrowing_unvalidated": 170,
-      "definition_throwing": 447,
+      "definition_nonthrowing_unvalidated": 178,
+      "definition_throwing": 439,
       "explicit_alias_no_visible_definition": 33
     },
     "libscesystemtts": {
@@ -1195,8 +1198,7 @@
       "explicit_alias_no_visible_definition": 109
     },
     "libscevcodec": {
-      "definition_nonthrowing_unvalidated": 7,
-      "definition_throwing": 1,
+      "definition_nonthrowing_unvalidated": 8,
       "explicit_alias_no_visible_definition": 3
     },
     "libscevdeccore": {
@@ -1227,7 +1229,8 @@
       "definition_nonthrowing_unvalidated": 18
     },
     "libscevdecwrap": {
-      "definition_throwing": 11
+      "definition_nonthrowing_unvalidated": 2,
+      "definition_throwing": 9
     },
     "libscevenc": {
       "definition_nonthrowing_unvalidated": 19,
@@ -1248,8 +1251,8 @@
       "definition_throwing": 1
     },
     "libscevideodec2": {
-      "definition_nonthrowing_unvalidated": 11,
-      "definition_throwing": 18
+      "definition_nonthrowing_unvalidated": 12,
+      "definition_throwing": 17
     },
     "libscevideodecoderarbitration": {
       "definition_nonthrowing_unvalidated": 1,
@@ -1397,12 +1400,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "f2cb1e3617fb27c2fe8d15d841766e160fb3479d",
+  "source_sha": "991ffe75a47a408763f68fcc3d0e045c40af817a",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 138,
-    "definition_nonthrowing_unvalidated": 21680,
-    "definition_throwing": 19187,
-    "explicit_alias_no_visible_definition": 4952
+    "definition_nonthrowing_unvalidated": 21741,
+    "definition_throwing": 19144,
+    "explicit_alias_no_visible_definition": 4944
   }
 }

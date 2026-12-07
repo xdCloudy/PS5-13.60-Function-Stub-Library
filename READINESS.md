@@ -2,7 +2,7 @@
 
 **What is this?** An auditable export-name catalogue and AnyPS5 stub research tracker. An export record is **not** a working function, and the inventory is much larger than the eligible system-library stub backlog.
 
-**Last refresh:** 2026-12-07T08:25:16+00:00 · **AnyPS5 main:** [f2cb1e3617fb](https://github.com/boykopovar/AnyPS5/commit/f2cb1e3617fb27c2fe8d15d841766e160fb3479d)
+**Last refresh:** 2026-12-07T22:55:32+00:00 · **AnyPS5 main:** [991ffe75a47a](https://github.com/boykopovar/AnyPS5/commit/991ffe75a47a408763f68fcc3d0e045c40af817a)
 
 ## At a glance
 
@@ -33,8 +33,8 @@
 | Statically prepared (saved) | 963 | Historical offline gates |
 | Fully validated (saved) | 0 | Historical build/runtime validation only |
 | **Present in AnyPS5 main source (live)** | **19,758** | Matched and rehashed library/NID/name in current upstream main; separate from qualified backlog |
-| With NotImplemented marker (live) | 10,182 | Source-level placeholder, not working behaviour |
-| With nonthrowing C ABI body (live) | 9,576 | No matching NotImplemented marker; **not** necessarily a tested implementation |
+| With NotImplemented marker (live) | 10,159 | Source-level placeholder, not working behaviour |
+| With nonthrowing C ABI body (live) | 9,599 | No matching NotImplemented marker; **not** necessarily a tested implementation |
 
 **Qualification correction:** the saved report listed 10,750, while the filtered count is 10,749 (difference +1 from saved). Separately, 7,119 named records need strict name/NID/status evidence review. These must not be silently promoted. The old `published to AnyPS5 = 0` is an **archived snapshot** and must not be treated as the current upstream count.
 
@@ -43,23 +43,23 @@
 | Evidence | Count | Meaning |
 |---|---:|---|
 | **Catalogued names present on merged AnyPS5 main** | **19,758 records / 19,751 unique NIDs** | **Live source evidence**, not the saved 0-counter |
-| Marked throwing/unimplemented | 10,182 | NotImplemented marker is visible in body |
-| Other nonthrowing source definitions | 9,576 | A source body exists; not necessarily correct, wired up or validated |
+| Marked throwing/unimplemented | 10,159 | NotImplemented marker is visible in body |
+| Other nonthrowing source definitions | 9,599 | A source body exists; not necessarily correct, wired up or validated |
 | Qualified NIDs also in main source | 8,140 | Potential existing coverage |
-| Additional qualified NIDs seen in open-PR additions | 584 | Possible reservations, not yet merged |
-| Qualified NIDs not observed by scans | 2,025 | **Not proof of no overlap** |
+| Additional qualified NIDs seen in open-PR additions | 2 | Possible reservations, not yet merged |
+| Qualified NIDs not observed by scans | 2,607 | **Not proof of no overlap** |
 
 ### Open PR coverage
 
-`██████████████████████` **1,497 / 1,529 (97.9%)** current open PR heads indexed.
+`██████████████████████` **1,501 / 1,533 (97.9%)** current open PR heads indexed.
 
 **Partial:** 32 PR heads remain. Scheduled runs accumulate SHA-keyed observations.
-Cache hits: 1,340 · newly scanned: 157 · failed checks: 32.
+Cache hits: 1,126 · newly scanned: 375 · failed checks: 32.
 **Before submitting a stub PR, still run a final exact overlap review against current main and all open PRs.**
 
 ## Automatically imported AnyPS5 source evidence
 
-**21,035** public source-name proposals are available in the [review queue](reports/upstream-source-candidates.jsonl); **94** correspond to unnamed identities already in this firmware catalogue.
+**21,053** public source-name proposals are available in the [review queue](reports/upstream-source-candidates.jsonl); **94** correspond to unnamed identities already in this firmware catalogue.
 
 The proposed name, NID and source location are searchable, but the name is **not independently verified against firmware**, nor are ABI or behaviour confirmed. Publication-filtered strings are not promoted. [NID-only review queue](reports/upstream-review-queue.jsonl).
 
@@ -82,7 +82,7 @@ Top 12 libraries sorted by assessed qualified records not seen in current main o
 |---|---:|---:|---:|---:|---:|
 | libSceJsc | 2,951 | 558 | 313 | 0 | 2,638 |
 | libSceNKWebKit | 8,614 | 8,807 | 6,895 | 0 | 1,719 |
-| libSceNpCommon | 782 | 444 | 89 | 582 | 111 |
+| libSceNpCommon | 782 | 444 | 89 | 0 | 693 |
 | libSceIcu | 72 | 48 | 43 | 2 | 27 |
 | libSceVideoOut | 133 | 166 | 111 | 0 | 22 |
 | libSceMediaFrameworkInterface | 139 | 120 | 120 | 0 | 19 |
