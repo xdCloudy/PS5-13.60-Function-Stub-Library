@@ -2716,7 +2716,7 @@
   "schema_version": 1,
   "sources": {
     "13.60": {
-      "commit": "84a38486921226ea89fc700df962cb761771358f",
+      "commit": "fce9c183aa11670624e468cc0dcba6ba73278ab2",
       "counts": {
         "confirmed_exports": 302338,
         "files": 757,
@@ -2736,6 +2736,6 @@
       "repository": "DNNDHH/PS5-3.20_Libs"
     },
     "upstream_open_pr_scan_complete": false,
-    "upstream_snapshot_commit": "f2cb1e3617fb27c2fe8d15d841766e160fb3479d"
+    "upstream_snapshot_commit": "991ffe75a47a408763f68fcc3d0e045c40af817a"
   }
 }
