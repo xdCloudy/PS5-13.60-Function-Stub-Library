@@ -4,7 +4,7 @@
   "explicit_export_alias_records": 5035,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 46613,
+  "observed_library_nid_records": 46631,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -13,13 +13,13 @@
     "libc": {
       "assembly_definition_unvalidated": 4,
       "declaration_without_visible_definition": 6,
-      "definition_nonthrowing_unvalidated": 2246,
+      "definition_nonthrowing_unvalidated": 2255,
       "definition_throwing": 8,
       "explicit_alias_no_visible_definition": 12
     },
     "libcairo": {
-      "definition_nonthrowing_unvalidated": 146,
-      "definition_throwing": 15
+      "definition_nonthrowing_unvalidated": 147,
+      "definition_throwing": 14
     },
     "libcprm": {
       "definition_throwing": 35,
@@ -49,13 +49,13 @@
     "libkernel": {
       "assembly_definition_unvalidated": 4,
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 790,
-      "definition_throwing": 24,
+      "definition_nonthrowing_unvalidated": 789,
+      "definition_throwing": 25,
       "explicit_alias_no_visible_definition": 1
     },
     "libkernel_sys": {
       "definition_nonthrowing_unvalidated": 200,
-      "definition_throwing": 577,
+      "definition_throwing": 578,
       "explicit_alias_no_visible_definition": 160
     },
     "libkernel_web": {
@@ -112,7 +112,7 @@
       "definition_throwing": 301
     },
     "libsceagc": {
-      "definition_nonthrowing_unvalidated": 248,
+      "definition_nonthrowing_unvalidated": 249,
       "definition_throwing": 3
     },
     "libsceagcdriver": {
@@ -594,8 +594,8 @@
       "explicit_alias_no_visible_definition": 3
     },
     "libscejsc": {
-      "definition_nonthrowing_unvalidated": 187,
-      "definition_throwing": 585,
+      "definition_nonthrowing_unvalidated": 188,
+      "definition_throwing": 584,
       "explicit_alias_no_visible_definition": 24
     },
     "libscejson": {
@@ -623,8 +623,8 @@
     "libscelibcinternal": {
       "assembly_definition_unvalidated": 1,
       "declaration_without_visible_definition": 4,
-      "definition_nonthrowing_unvalidated": 913,
-      "definition_throwing": 313,
+      "definition_nonthrowing_unvalidated": 914,
+      "definition_throwing": 312,
       "explicit_alias_no_visible_definition": 492
     },
     "libscelibressl": {
@@ -632,8 +632,8 @@
       "definition_throwing": 109
     },
     "libscelibressl3": {
-      "definition_nonthrowing_unvalidated": 413,
-      "definition_throwing": 46,
+      "definition_nonthrowing_unvalidated": 414,
+      "definition_throwing": 45,
       "explicit_alias_no_visible_definition": 370
     },
     "libscelogindialog": {
@@ -673,7 +673,8 @@
       "definition_throwing": 5
     },
     "libscemetadatareaderwriter": {
-      "definition_throwing": 47,
+      "definition_nonthrowing_unvalidated": 4,
+      "definition_throwing": 43,
       "explicit_alias_no_visible_definition": 8
     },
     "libscemouse": {
@@ -741,8 +742,8 @@
       "explicit_alias_no_visible_definition": 475
     },
     "libscenkwebkitrequirements": {
-      "definition_nonthrowing_unvalidated": 200,
-      "definition_throwing": 39,
+      "definition_nonthrowing_unvalidated": 212,
+      "definition_throwing": 34,
       "explicit_alias_no_visible_definition": 32
     },
     "libscenotification": {
@@ -1399,12 +1400,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "d98e7bfc593f11d83b97ae2a397d30654dff8df7",
+  "source_sha": "1fe2e1e05dc80f8eb4c616ec5e6945a1bcf3f958",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 138,
-    "definition_nonthrowing_unvalidated": 22017,
-    "definition_throwing": 19012,
+    "definition_nonthrowing_unvalidated": 22046,
+    "definition_throwing": 19001,
     "explicit_alias_no_visible_definition": 5035
   }
 }
