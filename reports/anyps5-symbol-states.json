@@ -1,10 +1,10 @@
 {
   "assembly_definition_records": 411,
   "build_verified": null,
-  "explicit_export_alias_records": 4893,
+  "explicit_export_alias_records": 4889,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 46643,
+  "observed_library_nid_records": 46650,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -13,13 +13,13 @@
     "libc": {
       "assembly_definition_unvalidated": 4,
       "declaration_without_visible_definition": 6,
-      "definition_nonthrowing_unvalidated": 2362,
+      "definition_nonthrowing_unvalidated": 2370,
       "definition_throwing": 8,
       "explicit_alias_no_visible_definition": 12
     },
     "libcairo": {
-      "definition_nonthrowing_unvalidated": 151,
-      "definition_throwing": 10
+      "definition_nonthrowing_unvalidated": 153,
+      "definition_throwing": 8
     },
     "libcprm": {
       "definition_throwing": 35,
@@ -30,8 +30,8 @@
       "explicit_alias_no_visible_definition": 61
     },
     "libcurl": {
-      "definition_nonthrowing_unvalidated": 116,
-      "definition_throwing": 11
+      "definition_nonthrowing_unvalidated": 117,
+      "definition_throwing": 10
     },
     "libfontconfig": {
       "definition_nonthrowing_unvalidated": 38,
@@ -539,8 +539,8 @@
     },
     "libsceicu": {
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 803,
-      "definition_throwing": 2075,
+      "definition_nonthrowing_unvalidated": 817,
+      "definition_throwing": 2063,
       "explicit_alias_no_visible_definition": 547
     },
     "libsceidu": {
@@ -623,18 +623,18 @@
     "libscelibcinternal": {
       "assembly_definition_unvalidated": 1,
       "declaration_without_visible_definition": 4,
-      "definition_nonthrowing_unvalidated": 918,
-      "definition_throwing": 307,
-      "explicit_alias_no_visible_definition": 458
+      "definition_nonthrowing_unvalidated": 922,
+      "definition_throwing": 303,
+      "explicit_alias_no_visible_definition": 455
     },
     "libscelibressl": {
-      "definition_nonthrowing_unvalidated": 468,
-      "definition_throwing": 107
+      "definition_nonthrowing_unvalidated": 469,
+      "definition_throwing": 106
     },
     "libscelibressl3": {
-      "definition_nonthrowing_unvalidated": 432,
-      "definition_throwing": 35,
-      "explicit_alias_no_visible_definition": 363
+      "definition_nonthrowing_unvalidated": 435,
+      "definition_throwing": 33,
+      "explicit_alias_no_visible_definition": 362
     },
     "libscelogindialog": {
       "definition_nonthrowing_unvalidated": 7
@@ -841,8 +841,8 @@
       "explicit_alias_no_visible_definition": 6
     },
     "libscenptrophy": {
-      "definition_nonthrowing_unvalidated": 26,
-      "definition_throwing": 84,
+      "definition_nonthrowing_unvalidated": 27,
+      "definition_throwing": 83,
       "explicit_alias_no_visible_definition": 6
     },
     "libscenptrophy2": {
@@ -1027,8 +1027,8 @@
       "explicit_alias_no_visible_definition": 15
     },
     "libscesavedata.native": {
-      "definition_nonthrowing_unvalidated": 59,
-      "definition_throwing": 61
+      "definition_nonthrowing_unvalidated": 57,
+      "definition_throwing": 63
     },
     "libscesavedatadialog": {
       "declaration_without_visible_definition": 8
@@ -1401,12 +1401,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "9ecd328e01d28220ece8134c88f4357b42d3ccef",
+  "source_sha": "b947707d9401e96643957c826d16edd9ad6b6a9d",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 138,
-    "definition_nonthrowing_unvalidated": 22363,
-    "definition_throwing": 18838,
-    "explicit_alias_no_visible_definition": 4893
+    "definition_nonthrowing_unvalidated": 22395,
+    "definition_throwing": 18817,
+    "explicit_alias_no_visible_definition": 4889
   }
 }
