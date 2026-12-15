@@ -9,8 +9,8 @@ Exact guest ABI is needed to claim returning behaviour, not to propose an explic
 | Status | Count |
 |---|---:|
 | historical_or_unqualified | 9452 |
-| priority_candidates | 690 |
-| source_symbol_already_observed | 8419 |
+| priority_candidates | 692 |
+| source_symbol_already_observed | 8417 |
 | source_symbol_in_other_provider | 2277 |
 
 ## Highest-volume libraries
@@ -19,7 +19,7 @@ Exact guest ABI is needed to claim returning behaviour, not to propose an explic
 |---|---:|---:|---:|
 | libSceNpCommon | 238 | 344 | 582 |
 | libSceNKWebKit | 2 | 82 | 84 |
-| libSceIcu | 17 | 0 | 17 |
+| libSceIcu | 19 | 0 | 19 |
 | libSceJsc | 2 | 2 | 4 |
 | libSceAgc | 0 | 2 | 2 |
 | libSceNgs2 | 0 | 1 | 1 |
@@ -41,7 +41,9 @@ Exact guest ABI is needed to claim returning behaviour, not to propose an explic
 | libSceIcu | uscript_getScript | fiX2RRLQhak | dual_3.20_and_13.60 | none |
 | libSceIcu | unorm2_getNFCInstance | ikNH4c6kdMw | dual_3.20_and_13.60 | none |
 | libSceIcu | udata_setFileAccess | mCyTdtewGpk | dual_3.20_and_13.60 | none |
+| libSceIcu | utext_openUChars | o9+yMOok2Zs | dual_3.20_and_13.60 | none |
 | libSceIcu | u_toupper | rpv+luk5Ye0 | dual_3.20_and_13.60 | none |
+| libSceIcu | utext_setup | sEKpfqARKPI | dual_3.20_and_13.60 | none |
 | libSceIcu | uloc_setKeywordValue | sw98L1MbqpM | dual_3.20_and_13.60 | none |
 | libSceIcu | udata_setCommonData | wHZwCpZVcGI | dual_3.20_and_13.60 | none |
 | libSceIcu | uloc_minimizeSubtags | yb9tILRzD1k | dual_3.20_and_13.60 | none |
@@ -101,8 +103,6 @@ Exact guest ABI is needed to claim returning behaviour, not to propose an explic
 | libSceNpCommon | _ZN3sce2np10JsonParser5ParseEPKcm | CDzSgHA6hWg | dual_3.20_and_13.60 | none |
 | libSceNpCommon | _ZNK3sce2np10JsonNumber5CloneEP16SceNpAllocatorEx | COxqqhvLSyM | dual_3.20_and_13.60 | none |
 | libSceNpCommon | _ZN3sce2np9WorkQueue6IsInitEv | CznMfhTIvVY | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZN3sce2np10JsonObject5ClearEv | DiHxx2k5zfM | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZNK3sce2np9JsonArray5CloneEP16SceNpAllocatorEx | EcboqmwkrMY | dual_3.20_and_13.60 | none |
 
 None of these are independently validated as guest ABI. Public SDK header names
 and 3.20 forwarding entries do not establish the correct guest ABI or behaviour.
