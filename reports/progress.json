@@ -1,18 +1,18 @@
 {
   "generated_from": {
-    "anyps5_main_commit": "4ef1c473801080dc688757a93bb988e2659a44b2",
+    "anyps5_main_commit": "0261429cd59ffa365dfbab3b67aa50332d055bf9",
     "anyps5_open_prs": {
       "method": "Current PR heads cached by SHA with post-scan re-enumeration; missing/truncated patches, missing additions counts and GitHub's 3000-file cap fail closed. APS5_VABI and literal APS5_EXPORT identities are provisional reservations, not exhaustive symbol absence.",
-      "open_pr_cache_expired_or_closed": 46,
-      "open_pr_cached": 1037,
+      "open_pr_cache_expired_or_closed": 38,
+      "open_pr_cached": 1065,
       "open_pr_coverage_complete": false,
       "open_pr_errors": 22,
-      "open_pr_newly_scanned": 66,
-      "open_pr_scanned": 1103,
+      "open_pr_newly_scanned": 50,
+      "open_pr_scanned": 1115,
       "open_pr_snapshot_stable": true,
       "open_pr_stale_heads_invalidated": 0,
       "open_pr_symbol_coverage_complete": false,
-      "open_pr_total": 1125,
+      "open_pr_total": 1137,
       "open_pr_unscanned": 22
     },
     "catalog_manifest_counts": {
@@ -23,7 +23,7 @@
       "unresolved_or_withheld_names": 266953,
       "withheld_names": 2
     },
-    "generated_at_utc": "2026-12-17T17:57:50+00:00",
+    "generated_at_utc": "2026-12-17T22:08:42+00:00",
     "upstream_sync": "source-scanned"
   },
   "inventory": {
@@ -7191,12 +7191,12 @@
     "anyps5_main_tracked_unique_nids_live": 19724,
     "auto_imported_catalog_matching_proposals": 94,
     "auto_imported_public_source_name_proposals": 21572,
-    "external_source_evidence_records": 42341,
+    "external_source_evidence_records": 42353,
     "fully_validated_saved_snapshot": 0,
     "locally_generated_saved_snapshot": 963,
     "main_nonthrowing_definition_record_matches": 3523,
     "main_throwing_marker_record_matches": 4615,
-    "new_upstream_nid_candidates_for_review": 22640,
+    "new_upstream_nid_candidates_for_review": 22652,
     "published_upstream_saved_snapshot": 0,
     "qualified_library_nid_records_recomputed": 13395,
     "qualified_records_outside_strict_rehash_gate": 1966,

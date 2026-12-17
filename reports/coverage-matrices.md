@@ -2,7 +2,7 @@
 
 All figures come from the canonical inventory and generated source observations. A known function is not necessarily a working function.
 
-**Last refresh:** 2026-12-17T17:57:50+00:00 (scheduled polling, not instantaneous).
+**Last refresh:** 2026-12-17T22:08:42+00:00 (scheduled polling, not instantaneous).
 
 ## A. Discovery
 
@@ -835,7 +835,7 @@ All figures come from the canonical inventory and generated source observations.
 
 ### AnyPS5 changes since the previous revision
 
-Previous SHA: a5346cb65b19b2df9bf766d21dc3f6e78f73efce
+Previous SHA: 4ef1c473801080dc688757a93bb988e2659a44b2
 Added identities: 0; removed: 0; changed source classifications: 0.
 These values do not verify implementation changes or runtime behaviour.
 
@@ -903,9 +903,9 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Signal | Value |
 |---|---|
-| last refresh utc | 2026-12-17T17:57:50+00:00 |
-| pr scanned | 1,103 |
-| pr total | 1,125 |
+| last refresh utc | 2026-12-17T22:08:42+00:00 |
+| pr scanned | 1,115 |
+| pr total | 1,137 |
 | pr complete | 0 |
 | pr errors | 22 |
 | anyps5 symbol observations | 46,787 |
@@ -929,7 +929,6 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Observed at (UTC) | Indexed | Strictly verified names | AnyPS5 main source matches | Open PR heads scanned |
 |---|---:|---:|---:|---:|
-| 2026-12-07T00:15:52+00:00 | 314,038 | 39,966 | 19,758 | 1,572 |
 | 2026-12-07T08:25:16+00:00 | 314,038 | 39,966 | 19,758 | 1,497 |
 | 2026-12-07T22:55:32+00:00 | 314,038 | 39,966 | 19,758 | 1,501 |
 | 2026-12-08T10:58:40+00:00 | 314,038 | 39,966 | 19,758 | 1,376 |
@@ -949,6 +948,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | 2026-12-17T01:48:31+00:00 | 314,038 | 39,966 | 19,731 | 1,068 |
 | 2026-12-17T09:54:40+00:00 | 314,038 | 39,966 | 19,731 | 1,083 |
 | 2026-12-17T17:57:50+00:00 | 314,038 | 39,966 | 19,731 | 1,103 |
+| 2026-12-17T22:08:42+00:00 | 314,038 | 39,966 | 19,731 | 1,115 |
 
 ### Coverage denominators
 
