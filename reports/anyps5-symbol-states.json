@@ -466,8 +466,7 @@
       "definition_throwing": 22
     },
     "libscegameupdate": {
-      "definition_nonthrowing_unvalidated": 7,
-      "definition_throwing": 1
+      "definition_nonthrowing_unvalidated": 8
     },
     "libscegic": {
       "definition_nonthrowing_unvalidated": 1
@@ -631,8 +630,8 @@
       "definition_throwing": 97
     },
     "libscelibressl3": {
-      "definition_nonthrowing_unvalidated": 469,
-      "definition_throwing": 28,
+      "definition_nonthrowing_unvalidated": 470,
+      "definition_throwing": 27,
       "explicit_alias_no_visible_definition": 341
     },
     "libscelogindialog": {
@@ -1400,12 +1399,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "20ef3cb2014c38297bba76c116ab9ce5f1b48ae6",
+  "source_sha": "437310a67e9a7553af723c9c417925677737e1c9",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 137,
-    "definition_nonthrowing_unvalidated": 23067,
-    "definition_throwing": 18342,
+    "definition_nonthrowing_unvalidated": 23069,
+    "definition_throwing": 18340,
     "explicit_alias_no_visible_definition": 4852
   }
 }
