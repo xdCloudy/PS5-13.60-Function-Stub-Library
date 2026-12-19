@@ -1192,8 +1192,8 @@
       "definition_nonthrowing_unvalidated": 7
     },
     "libsceuserservice": {
-      "definition_nonthrowing_unvalidated": 45,
-      "definition_throwing": 650,
+      "definition_nonthrowing_unvalidated": 46,
+      "definition_throwing": 649,
       "explicit_alias_no_visible_definition": 109
     },
     "libscevcodec": {
@@ -1399,12 +1399,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "46331430f00cf6ca2a87e9c6f5f92786c04ba180",
+  "source_sha": "8a4a6a327091def5512a8addc0414c825445ba55",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 138,
-    "definition_nonthrowing_unvalidated": 23281,
-    "definition_throwing": 18179,
+    "definition_nonthrowing_unvalidated": 23282,
+    "definition_throwing": 18178,
     "explicit_alias_no_visible_definition": 4852
   }
 }
