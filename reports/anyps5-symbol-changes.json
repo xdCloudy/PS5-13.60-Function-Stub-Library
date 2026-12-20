@@ -1,188 +1,227 @@
 {
-  "added": 16,
+  "added": 13,
   "baseline_only": false,
-  "changed_source_classifications": 20,
+  "changed_source_classifications": 40,
   "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-  "previous_source_sha": "a635318ed14f3bf14f53548635c8ddd1e18488c6",
-  "removed": 7,
+  "previous_source_sha": "a776e8556e5eca3224c73e0bea9d44ac69188938",
+  "removed": 0,
   "samples_added": [
     {
-      "library": "libscefreetype",
-      "nid": "EDs2Xereb6c"
+      "library": "libc",
+      "nid": "1pTt3oSzi/A"
     },
     {
-      "library": "libscefreetype",
-      "nid": "LIyIBzf6n70"
+      "library": "libc",
+      "nid": "9PdoqQ9LTck"
     },
     {
-      "library": "libscefreetype",
-      "nid": "TJjeYZgiz70"
+      "library": "libc",
+      "nid": "IWNqXvyMW2o"
     },
     {
-      "library": "libscefreetype",
-      "nid": "kXIXw3FqYRw"
+      "library": "libc",
+      "nid": "LsfY9M9uKGU"
     },
     {
-      "library": "libscefreetype",
-      "nid": "oIRLsnFxqEo"
+      "library": "libc",
+      "nid": "boIENaXJfRU"
     },
     {
-      "library": "libscefreetype",
-      "nid": "p0Q7SlnfX2k"
+      "library": "libc",
+      "nid": "dpZr2TePVds"
     },
     {
-      "library": "libscefreetype",
-      "nid": "qqQA+UQ6SZA"
+      "library": "libc",
+      "nid": "gKqUOrYcdaA"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "A7uqyVqYNO8"
+      "library": "libc",
+      "nid": "iIyYw1uQEgU"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "AozsBOFjRR0"
+      "library": "libc",
+      "nid": "j7ezxCaFL0o"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "MLBT9zcJp68"
+      "library": "libc",
+      "nid": "kzoMeWyZDqE"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "NRuHBLXLZjQ"
+      "library": "libc",
+      "nid": "l+XZd3d4CrM"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "Of3Kb6oGMDg"
+      "library": "libc",
+      "nid": "l/fNCzrIPxo"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "QlnSnTCE9GE"
-    },
-    {
-      "library": "libscefreetypeot",
-      "nid": "ewHJPCenRC0"
-    },
-    {
-      "library": "libscegnmdriver",
-      "nid": "lanBueDMRsU"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "B21eCU7FBhg"
+      "library": "libc",
+      "nid": "sNBZ4tIWR2E"
     }
   ],
   "samples_changed": [
     {
-      "library": "libscefreetype",
-      "nid": "sQfGtPNLtN0"
+      "library": "libscegnmdriver",
+      "nid": "Oy2JfoJ6ej8"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "40Wa2neSLM0"
+      "library": "libscegnmdriver",
+      "nid": "aj3L/iaFmyk"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "GNsiLzm4SH8"
+      "library": "libscegnmdriver",
+      "nid": "hMrizu64BzQ"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "M156RuYoUbU"
+      "library": "libscejsc",
+      "nid": "+ww+pcpOFNc"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "OeNH41MA2Vs"
+      "library": "libscejsc",
+      "nid": "/n+x6ZBExPE"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "j-uMQE+unFY"
+      "library": "libscejsc",
+      "nid": "1IIKnMD2xqM"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "pSgOzwkzx4Y"
+      "library": "libscejsc",
+      "nid": "1dq4iQIG88U"
     },
     {
-      "library": "libscefreetypeot",
-      "nid": "wPQ0rMK4-JU"
+      "library": "libscejsc",
+      "nid": "2BtaIvBG7/Y"
     },
     {
-      "library": "libscehttpcache",
-      "nid": "V03vkc5c50w"
+      "library": "libscejsc",
+      "nid": "4AO3zU38Gd8"
     },
     {
-      "library": "libscehttpcache",
-      "nid": "dIQhFL4sKBo"
+      "library": "libscejsc",
+      "nid": "6jZLakbLGTI"
     },
     {
-      "library": "libscelibcinternal",
-      "nid": "4G48j6LNymI"
+      "library": "libscejsc",
+      "nid": "6kEVUeU2EL8"
     },
     {
-      "library": "libscelibcinternal",
-      "nid": "BiK3pzDe5WI"
+      "library": "libscejsc",
+      "nid": "A3YOM+5fr5A"
     },
     {
-      "library": "libscelibcinternal",
-      "nid": "dEqbFzlnYTc"
+      "library": "libscejsc",
+      "nid": "E5qSFrM0WtE"
     },
     {
-      "library": "libscelibressl3",
-      "nid": "1ryrjfs/7+w"
+      "library": "libscejsc",
+      "nid": "HB6rCHl8fMs"
     },
     {
-      "library": "libscelibressl3",
-      "nid": "3sV9ityMP2k"
+      "library": "libscejsc",
+      "nid": "I29SrxImX/A"
     },
     {
-      "library": "libscelibressl3",
-      "nid": "4oFlV7MHOPY"
+      "library": "libscejsc",
+      "nid": "K51HUUV9AWA"
     },
     {
-      "library": "libscelibressl3",
-      "nid": "85KJaKnQnO4"
+      "library": "libscejsc",
+      "nid": "M0yz1LPGSaE"
     },
     {
-      "library": "libscelibressl3",
-      "nid": "Q07JwP9SMek"
+      "library": "libscejsc",
+      "nid": "MejItkj1J4c"
     },
     {
-      "library": "libscelibressl3",
-      "nid": "QC8THHPY2CQ"
+      "library": "libscejsc",
+      "nid": "ONNjULAZbZo"
     },
     {
-      "library": "libscelibressl3",
-      "nid": "XBDBPt6CqB0"
+      "library": "libscejsc",
+      "nid": "PoT9sdk4N18"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "QYuJju6ucf8"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "SE8wOZcQFuc"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "URX9kwFwkis"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "XVb+0NN54gc"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "XXiJQqFMwl8"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "aTSGWfAX47k"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "djdfuFWlVPI"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "eiR/c3WYWAE"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "gQ0v9iNBI44"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "i1zdtddvwdE"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "iSHhSAr1jks"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "mLHS0Q4GV/o"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "pFS2eHSDMLU"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "qEvRt3Wki8E"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "rUSjmJ0daUk"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "xN7BBNHgLrs"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "yDG0A0GSJX0"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "z7ey00+6y+Q"
+    },
+    {
+      "library": "libscejsc",
+      "nid": "zaTKTpTARAU"
+    },
+    {
+      "library": "libscenkwebkit",
+      "nid": "yxwlKktzy6Y"
     }
   ],
-  "samples_removed": [
-    {
-      "library": "libscefreetypeot",
-      "nid": "8OBOq3N0Lyc"
-    },
-    {
-      "library": "libscefreetypeot",
-      "nid": "KSceTnrJcN4"
-    },
-    {
-      "library": "libscefreetypeot",
-      "nid": "KfkRCu2RJQ0"
-    },
-    {
-      "library": "libscefreetypeot",
-      "nid": "LhpkvmwDywQ"
-    },
-    {
-      "library": "libscefreetypeot",
-      "nid": "f4IXtxu4OSc"
-    },
-    {
-      "library": "libscefreetypeot",
-      "nid": "mPJ9/7+v1SU"
-    },
-    {
-      "library": "libscefreetypeot",
-      "nid": "rgHYRuD+PFs"
-    }
-  ],
+  "samples_removed": [],
   "schema_version": 1,
-  "source_sha": "a776e8556e5eca3224c73e0bea9d44ac69188938"
+  "source_sha": "df9db10c993b1c369984828de7403e710d9efefb"
 }
