@@ -1,18 +1,18 @@
 {
   "generated_from": {
-    "anyps5_main_commit": "df9db10c993b1c369984828de7403e710d9efefb",
+    "anyps5_main_commit": "e4ad6caa52cd61b5922aa3a8fe85102fc380be51",
     "anyps5_open_prs": {
       "method": "Current PR heads cached by SHA with post-scan re-enumeration; missing/truncated patches, missing additions counts and GitHub's 3000-file cap fail closed. APS5_VABI and literal APS5_EXPORT identities are provisional reservations, not exhaustive symbol absence.",
-      "open_pr_cache_expired_or_closed": 86,
-      "open_pr_cached": 905,
+      "open_pr_cache_expired_or_closed": 133,
+      "open_pr_cached": 870,
       "open_pr_coverage_complete": false,
       "open_pr_errors": 21,
-      "open_pr_newly_scanned": 98,
-      "open_pr_scanned": 1003,
+      "open_pr_newly_scanned": 129,
+      "open_pr_scanned": 999,
       "open_pr_snapshot_stable": true,
       "open_pr_stale_heads_invalidated": 0,
       "open_pr_symbol_coverage_complete": false,
-      "open_pr_total": 1024,
+      "open_pr_total": 1020,
       "open_pr_unscanned": 21
     },
     "catalog_manifest_counts": {
@@ -23,7 +23,7 @@
       "unresolved_or_withheld_names": 266953,
       "withheld_names": 2
     },
-    "generated_at_utc": "2026-12-20T12:21:03+00:00",
+    "generated_at_utc": "2026-12-20T19:21:58+00:00",
     "upstream_sync": "source-scanned"
   },
   "inventory": {
@@ -7190,7 +7190,7 @@
     "anyps5_main_tracked_source_records_live": 19731,
     "anyps5_main_tracked_unique_nids_live": 19724,
     "auto_imported_catalog_matching_proposals": 94,
-    "auto_imported_public_source_name_proposals": 21673,
+    "auto_imported_public_source_name_proposals": 21685,
     "external_source_evidence_records": 42108,
     "fully_validated_saved_snapshot": 0,
     "locally_generated_saved_snapshot": 963,
@@ -7209,7 +7209,7 @@
     "source_names_withheld_by_safety_filter": 78,
     "statically_prepared_saved_snapshot": 963,
     "strictly_rehashed_qualified_unique_nids": 9158,
-    "upstream_source_definitions_seen": 42924,
+    "upstream_source_definitions_seen": 42957,
     "verified_catalog_identity_main_source_matches": 19731
   }
 }
