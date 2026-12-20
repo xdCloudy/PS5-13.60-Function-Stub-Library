@@ -4,7 +4,7 @@
   "explicit_export_alias_records": 4698,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 46707,
+  "observed_library_nid_records": 46716,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -434,7 +434,7 @@
     },
     "libscefreetype": {
       "declaration_without_visible_definition": 7,
-      "definition_nonthrowing_unvalidated": 168,
+      "definition_nonthrowing_unvalidated": 175,
       "definition_throwing": 9
     },
     "libscefreetypeol": {
@@ -482,7 +482,7 @@
       "explicit_alias_no_visible_definition": 7
     },
     "libscegnmdriver": {
-      "definition_nonthrowing_unvalidated": 103,
+      "definition_nonthrowing_unvalidated": 104,
       "definition_throwing": 13
     },
     "libscegnmdrivercompat1": {
@@ -528,8 +528,8 @@
       "definition_throwing": 20
     },
     "libscehttpcache": {
-      "definition_nonthrowing_unvalidated": 21,
-      "definition_throwing": 9,
+      "definition_nonthrowing_unvalidated": 23,
+      "definition_throwing": 7,
       "explicit_alias_no_visible_definition": 1
     },
     "libscehubapputil": {
@@ -621,8 +621,8 @@
     "libscelibcinternal": {
       "assembly_definition_unvalidated": 1,
       "declaration_without_visible_definition": 4,
-      "definition_nonthrowing_unvalidated": 997,
-      "definition_throwing": 246,
+      "definition_nonthrowing_unvalidated": 1000,
+      "definition_throwing": 243,
       "explicit_alias_no_visible_definition": 426
     },
     "libscelibressl": {
@@ -630,7 +630,7 @@
       "definition_throwing": 97
     },
     "libscelibressl3": {
-      "definition_nonthrowing_unvalidated": 470,
+      "definition_nonthrowing_unvalidated": 471,
       "definition_throwing": 27,
       "explicit_alias_no_visible_definition": 341
     },
@@ -1399,12 +1399,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "a635318ed14f3bf14f53548635c8ddd1e18488c6",
+  "source_sha": "a776e8556e5eca3224c73e0bea9d44ac69188938",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 138,
-    "definition_nonthrowing_unvalidated": 23286,
-    "definition_throwing": 18174,
+    "definition_nonthrowing_unvalidated": 23300,
+    "definition_throwing": 18169,
     "explicit_alias_no_visible_definition": 4698
   }
 }
