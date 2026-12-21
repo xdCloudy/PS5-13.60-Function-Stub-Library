@@ -2,7 +2,7 @@
 
 All figures come from the canonical inventory and generated source observations. A known function is not necessarily a working function.
 
-**Last refresh:** 2026-12-20T19:21:58+00:00 (scheduled polling, not instantaneous).
+**Last refresh:** 2026-12-21T00:25:51+00:00 (scheduled polling, not instantaneous).
 
 ## A. Discovery
 
@@ -835,8 +835,8 @@ All figures come from the canonical inventory and generated source observations.
 
 ### AnyPS5 changes since the previous revision
 
-Previous SHA: df9db10c993b1c369984828de7403e710d9efefb
-Added identities: 12; removed: 9; changed source classifications: 9.
+Previous SHA: e4ad6caa52cd61b5922aa3a8fe85102fc380be51
+Added identities: 3; removed: 2; changed source classifications: 7.
 These values do not verify implementation changes or runtime behaviour.
 
 ## D. Ownership classifications
@@ -903,14 +903,14 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Signal | Value |
 |---|---|
-| last refresh utc | 2026-12-20T19:21:58+00:00 |
-| pr scanned | 999 |
-| pr total | 1,020 |
+| last refresh utc | 2026-12-21T00:25:51+00:00 |
+| pr scanned | 1,005 |
+| pr total | 1,026 |
 | pr complete | 0 |
 | pr errors | 21 |
-| anyps5 symbol observations | 46,732 |
+| anyps5 symbol observations | 46,733 |
 | anyps5 declarations only | 138 |
-| anyps5 explicit alias records | 4,689 |
+| anyps5 explicit alias records | 4,687 |
 | anyps5 assembly definition records | 412 |
 | anyps5 export registration verified | unknown |
 | source 320 files | 275 |
@@ -921,7 +921,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | source 320 review items | 10,846 |
 | source 320 canonical auto changes | 0 |
 | source 320 statuses | {"already_indexed_and_named": 28312, "ownership_review_required": 4868, "withheld": 118} |
-| anyps5 public source proposals | 21,685 |
+| anyps5 public source proposals | 21,688 |
 | anyps5 withheld names | 78 |
 | overlap publication safe | 0 |
 
@@ -929,7 +929,6 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Observed at (UTC) | Indexed | Strictly verified names | AnyPS5 main source matches | Open PR heads scanned |
 |---|---:|---:|---:|---:|
-| 2026-12-14T00:57:31+00:00 | 314,038 | 39,966 | 19,733 | 1,000 |
 | 2026-12-14T19:20:07+00:00 | 314,038 | 39,966 | 19,731 | 969 |
 | 2026-12-15T15:28:02+00:00 | 314,038 | 39,966 | 19,731 | 994 |
 | 2026-12-16T08:37:02+00:00 | 314,038 | 39,966 | 19,731 | 1,025 |
@@ -949,6 +948,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | 2026-12-20T05:04:26+00:00 | 314,038 | 39,966 | 19,731 | 991 |
 | 2026-12-20T12:21:03+00:00 | 314,038 | 39,966 | 19,731 | 1,003 |
 | 2026-12-20T19:21:58+00:00 | 314,038 | 39,966 | 19,731 | 999 |
+| 2026-12-21T00:25:51+00:00 | 314,038 | 39,966 | 19,731 | 1,005 |
 
 ### Coverage denominators
 

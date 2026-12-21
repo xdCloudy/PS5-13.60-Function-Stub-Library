@@ -2,17 +2,17 @@
   "automation_health": {
     "anyps5_assembly_definition_records": 412,
     "anyps5_declarations_only": 138,
-    "anyps5_explicit_alias_records": 4689,
+    "anyps5_explicit_alias_records": 4687,
     "anyps5_export_registration_verified": null,
-    "anyps5_public_source_proposals": 21685,
-    "anyps5_symbol_observations": 46732,
+    "anyps5_public_source_proposals": 21688,
+    "anyps5_symbol_observations": 46733,
     "anyps5_withheld_names": 78,
-    "last_refresh_utc": "2026-12-20T19:21:58+00:00",
+    "last_refresh_utc": "2026-12-21T00:25:51+00:00",
     "overlap_publication_safe": false,
     "pr_complete": false,
     "pr_errors": 21,
-    "pr_scanned": 999,
-    "pr_total": 1020,
+    "pr_scanned": 1005,
+    "pr_total": 1026,
     "source_320_canonical_auto_changes": 0,
     "source_320_conflicts_quarantined": 10728,
     "source_320_files": 275,
@@ -127,7 +127,7 @@
     "strictly_verified_names": 39966,
     "unnamed_or_withheld": 266953
   },
-  "generated_at_utc": "2026-12-20T19:21:58+00:00",
+  "generated_at_utc": "2026-12-21T00:25:51+00:00",
   "libraries": [
     {
       "anyps5_assembly_unvalidated": 0,
@@ -1801,10 +1801,10 @@
     {
       "anyps5_assembly_unvalidated": 0,
       "anyps5_declarations_without_definitions": 0,
-      "anyps5_explicit_alias_without_visible_definition": 332,
+      "anyps5_explicit_alias_without_visible_definition": 330,
       "anyps5_main_definitions": 0,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 481,
+      "anyps5_source_nonthrowing_unvalidated": 484,
       "anyps5_source_throwing": 29,
       "conflicted": 0,
       "firmware_13_60": 665,
@@ -2167,10 +2167,10 @@
     {
       "anyps5_assembly_unvalidated": 0,
       "anyps5_declarations_without_definitions": 0,
-      "anyps5_explicit_alias_without_visible_definition": 332,
+      "anyps5_explicit_alias_without_visible_definition": 330,
       "anyps5_main_definitions": 0,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 481,
+      "anyps5_source_nonthrowing_unvalidated": 484,
       "anyps5_source_throwing": 29,
       "conflicted": 0,
       "firmware_13_60": 0,
@@ -20794,60 +20794,24 @@
     "strict_qualified_unique_nids": 9158
   },
   "recent_changes": {
-    "added": 12,
+    "added": 3,
     "baseline_only": false,
-    "changed_source_classifications": 9,
+    "changed_source_classifications": 7,
     "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-    "previous_source_sha": "df9db10c993b1c369984828de7403e710d9efefb",
-    "removed": 9,
+    "previous_source_sha": "e4ad6caa52cd61b5922aa3a8fe85102fc380be51",
+    "removed": 2,
     "samples_added": [
       {
         "library": "libscelibressl3",
-        "nid": "4e1S18A1dmg"
+        "nid": "JbsIdRVlYWU"
       },
       {
         "library": "libscelibressl3",
-        "nid": "Di7x/RXnP8M"
+        "nid": "cWqBZg61TEM"
       },
       {
         "library": "libscelibressl3",
-        "nid": "QCG3zFlJl2M"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "QJq8mc/8OhU"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "R/q+W4lvcd4"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "RQ5DtYIjYqY"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "S6SShIgKwlU"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "WoEzknWiyX8"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "dE7tFABvH84"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "f5842G0nYjw"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "kQ8zDYP/zME"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "yJymUjka1VM"
+        "nid": "iGaFSwBTl3k"
       }
     ],
     "samples_changed": [
@@ -20878,60 +20842,24 @@
       {
         "library": "libscelibressl3",
         "nid": "XBDBPt6CqB0"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "m5TjjktgUuI"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "pca0kxn7KqY"
       }
     ],
     "samples_removed": [
       {
         "library": "libscelibressl3",
-        "nid": "3enOTWb1NUo"
+        "nid": "2k6m8dF7sPc"
       },
       {
         "library": "libscelibressl3",
-        "nid": "E4lrM+EnUjA"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "Ky8m3qWEwjE"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "dKG2qYSn0Sc"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "hGwz-8X0XO8"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "irG0C95la6g"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "ln23C1hwb5o"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "nfHwXQKYceU"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "uIV7vlecUPo"
+        "nid": "PGsWNnS7CE8"
       }
     ],
     "schema_version": 1,
-    "source_sha": "e4ad6caa52cd61b5922aa3a8fe85102fc380be51"
+    "source_sha": "c1ed2035291d9612441f29b843293d80c36f4ad1"
   },
   "schema_version": 1,
   "source_revisions": {
-    "anyps5_main": "e4ad6caa52cd61b5922aa3a8fe85102fc380be51",
+    "anyps5_main": "c1ed2035291d9612441f29b843293d80c36f4ad1",
     "ps5_320": "b2a77c09cd71c01f34c790cfbe98c751a13262ad"
   },
   "trends": [
@@ -21951,6 +21879,16 @@
       "indexed": 314038,
       "observed_at_utc": "2026-12-20T19:21:58+00:00",
       "open_pr_scanned": 999,
+      "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
+      "qualified_unique_nids": 10749,
+      "strictly_verified_names": 39966
+    },
+    {
+      "anyps5_commit": "c1ed2035291d9612441f29b843293d80c36f4ad1",
+      "anyps5_main_matches": 19731,
+      "indexed": 314038,
+      "observed_at_utc": "2026-12-21T00:25:51+00:00",
+      "open_pr_scanned": 1005,
       "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
       "qualified_unique_nids": 10749,
       "strictly_verified_names": 39966

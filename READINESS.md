@@ -2,7 +2,7 @@
 
 **What is this?** An auditable export-name catalogue and AnyPS5 stub research tracker. An export record is **not** a working function, and the inventory is much larger than the eligible system-library stub backlog.
 
-**Last refresh:** 2026-12-20T19:21:58+00:00 · **AnyPS5 main:** [e4ad6caa52cd](https://github.com/boykopovar/AnyPS5/commit/e4ad6caa52cd61b5922aa3a8fe85102fc380be51)
+**Last refresh:** 2026-12-21T00:25:51+00:00 · **AnyPS5 main:** [c1ed2035291d](https://github.com/boykopovar/AnyPS5/commit/c1ed2035291d9612441f29b843293d80c36f4ad1)
 
 ## At a glance
 
@@ -51,15 +51,15 @@
 
 ### Open PR coverage
 
-`██████████████████████` **999 / 1,020 (97.9%)** current open PR heads indexed.
+`██████████████████████` **1,005 / 1,026 (98.0%)** current open PR heads indexed.
 
 **Partial:** 21 PR heads remain. Scheduled runs accumulate SHA-keyed observations.
-Cache hits: 870 · newly scanned: 129 · failed checks: 21.
+Cache hits: 948 · newly scanned: 57 · failed checks: 21.
 **Before submitting a stub PR, still run a final exact overlap review against current main and all open PRs.**
 
 ## Automatically imported AnyPS5 source evidence
 
-**21,685** public source-name proposals are available in the [review queue](reports/upstream-source-candidates.jsonl); **94** correspond to unnamed identities already in this firmware catalogue.
+**21,688** public source-name proposals are available in the [review queue](reports/upstream-source-candidates.jsonl); **94** correspond to unnamed identities already in this firmware catalogue.
 
 The proposed name, NID and source location are searchable, but the name is **not independently verified against firmware**, nor are ABI or behaviour confirmed. Publication-filtered strings are not promoted. [NID-only review queue](reports/upstream-review-queue.jsonl).
 

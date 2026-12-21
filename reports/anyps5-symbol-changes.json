@@ -1,58 +1,22 @@
 {
-  "added": 12,
+  "added": 3,
   "baseline_only": false,
-  "changed_source_classifications": 9,
+  "changed_source_classifications": 7,
   "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-  "previous_source_sha": "df9db10c993b1c369984828de7403e710d9efefb",
-  "removed": 9,
+  "previous_source_sha": "e4ad6caa52cd61b5922aa3a8fe85102fc380be51",
+  "removed": 2,
   "samples_added": [
     {
       "library": "libscelibressl3",
-      "nid": "4e1S18A1dmg"
+      "nid": "JbsIdRVlYWU"
     },
     {
       "library": "libscelibressl3",
-      "nid": "Di7x/RXnP8M"
+      "nid": "cWqBZg61TEM"
     },
     {
       "library": "libscelibressl3",
-      "nid": "QCG3zFlJl2M"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "QJq8mc/8OhU"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "R/q+W4lvcd4"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "RQ5DtYIjYqY"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "S6SShIgKwlU"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "WoEzknWiyX8"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "dE7tFABvH84"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "f5842G0nYjw"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "kQ8zDYP/zME"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "yJymUjka1VM"
+      "nid": "iGaFSwBTl3k"
     }
   ],
   "samples_changed": [
@@ -83,54 +47,18 @@
     {
       "library": "libscelibressl3",
       "nid": "XBDBPt6CqB0"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "m5TjjktgUuI"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "pca0kxn7KqY"
     }
   ],
   "samples_removed": [
     {
       "library": "libscelibressl3",
-      "nid": "3enOTWb1NUo"
+      "nid": "2k6m8dF7sPc"
     },
     {
       "library": "libscelibressl3",
-      "nid": "E4lrM+EnUjA"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "Ky8m3qWEwjE"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "dKG2qYSn0Sc"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "hGwz-8X0XO8"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "irG0C95la6g"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "ln23C1hwb5o"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "nfHwXQKYceU"
-    },
-    {
-      "library": "libscelibressl3",
-      "nid": "uIV7vlecUPo"
+      "nid": "PGsWNnS7CE8"
     }
   ],
   "schema_version": 1,
-  "source_sha": "e4ad6caa52cd61b5922aa3a8fe85102fc380be51"
+  "source_sha": "c1ed2035291d9612441f29b843293d80c36f4ad1"
 }
