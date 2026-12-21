@@ -2,7 +2,7 @@
 
 All figures come from the canonical inventory and generated source observations. A known function is not necessarily a working function.
 
-**Last refresh:** 2026-12-21T10:39:04+00:00 (scheduled polling, not instantaneous).
+**Last refresh:** 2026-12-21T21:06:09+00:00 (scheduled polling, not instantaneous).
 
 ## A. Discovery
 
@@ -903,9 +903,9 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Signal | Value |
 |---|---|
-| last refresh utc | 2026-12-21T10:39:04+00:00 |
-| pr scanned | 953 |
-| pr total | 974 |
+| last refresh utc | 2026-12-21T21:06:09+00:00 |
+| pr scanned | 984 |
+| pr total | 1,005 |
 | pr complete | 0 |
 | pr errors | 21 |
 | anyps5 symbol observations | 46,736 |
@@ -929,7 +929,6 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Observed at (UTC) | Indexed | Strictly verified names | AnyPS5 main source matches | Open PR heads scanned |
 |---|---:|---:|---:|---:|
-| 2026-12-15T15:28:02+00:00 | 314,038 | 39,966 | 19,731 | 994 |
 | 2026-12-16T08:37:02+00:00 | 314,038 | 39,966 | 19,731 | 1,025 |
 | 2026-12-16T19:29:13+00:00 | 314,038 | 39,966 | 19,731 | 1,047 |
 | 2026-12-17T01:48:31+00:00 | 314,038 | 39,966 | 19,731 | 1,068 |
@@ -949,6 +948,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | 2026-12-20T19:21:58+00:00 | 314,038 | 39,966 | 19,731 | 999 |
 | 2026-12-21T00:25:51+00:00 | 314,038 | 39,966 | 19,731 | 1,005 |
 | 2026-12-21T10:39:04+00:00 | 314,038 | 39,966 | 19,731 | 953 |
+| 2026-12-21T21:06:09+00:00 | 314,038 | 39,966 | 19,731 | 984 |
 
 ### Coverage denominators
 
