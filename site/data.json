@@ -2,17 +2,17 @@
   "automation_health": {
     "anyps5_assembly_definition_records": 412,
     "anyps5_declarations_only": 138,
-    "anyps5_explicit_alias_records": 4687,
+    "anyps5_explicit_alias_records": 4683,
     "anyps5_export_registration_verified": null,
-    "anyps5_public_source_proposals": 21688,
-    "anyps5_symbol_observations": 46733,
+    "anyps5_public_source_proposals": 21695,
+    "anyps5_symbol_observations": 46736,
     "anyps5_withheld_names": 78,
-    "last_refresh_utc": "2026-12-21T00:25:51+00:00",
+    "last_refresh_utc": "2026-12-21T10:39:04+00:00",
     "overlap_publication_safe": false,
     "pr_complete": false,
     "pr_errors": 21,
-    "pr_scanned": 1005,
-    "pr_total": 1026,
+    "pr_scanned": 953,
+    "pr_total": 974,
     "source_320_canonical_auto_changes": 0,
     "source_320_conflicts_quarantined": 10728,
     "source_320_files": 275,
@@ -127,7 +127,7 @@
     "strictly_verified_names": 39966,
     "unnamed_or_withheld": 266953
   },
-  "generated_at_utc": "2026-12-21T00:25:51+00:00",
+  "generated_at_utc": "2026-12-21T10:39:04+00:00",
   "libraries": [
     {
       "anyps5_assembly_unvalidated": 0,
@@ -1801,10 +1801,10 @@
     {
       "anyps5_assembly_unvalidated": 0,
       "anyps5_declarations_without_definitions": 0,
-      "anyps5_explicit_alias_without_visible_definition": 330,
+      "anyps5_explicit_alias_without_visible_definition": 326,
       "anyps5_main_definitions": 0,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 484,
+      "anyps5_source_nonthrowing_unvalidated": 489,
       "anyps5_source_throwing": 29,
       "conflicted": 0,
       "firmware_13_60": 665,
@@ -2167,10 +2167,10 @@
     {
       "anyps5_assembly_unvalidated": 0,
       "anyps5_declarations_without_definitions": 0,
-      "anyps5_explicit_alias_without_visible_definition": 330,
+      "anyps5_explicit_alias_without_visible_definition": 326,
       "anyps5_main_definitions": 0,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 484,
+      "anyps5_source_nonthrowing_unvalidated": 489,
       "anyps5_source_throwing": 29,
       "conflicted": 0,
       "firmware_13_60": 0,
@@ -2379,7 +2379,7 @@
       "anyps5_explicit_alias_without_visible_definition": 0,
       "anyps5_main_definitions": 5,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 482,
+      "anyps5_source_nonthrowing_unvalidated": 484,
       "anyps5_source_throwing": 97,
       "conflicted": 0,
       "firmware_13_60": 414,
@@ -2457,7 +2457,7 @@
       "anyps5_explicit_alias_without_visible_definition": 0,
       "anyps5_main_definitions": 5,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 482,
+      "anyps5_source_nonthrowing_unvalidated": 484,
       "anyps5_source_throwing": 97,
       "conflicted": 0,
       "firmware_13_60": 0,
@@ -20794,72 +20794,72 @@
     "strict_qualified_unique_nids": 9158
   },
   "recent_changes": {
-    "added": 3,
+    "added": 7,
     "baseline_only": false,
-    "changed_source_classifications": 7,
+    "changed_source_classifications": 1,
     "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-    "previous_source_sha": "e4ad6caa52cd61b5922aa3a8fe85102fc380be51",
-    "removed": 2,
+    "previous_source_sha": "c1ed2035291d9612441f29b843293d80c36f4ad1",
+    "removed": 4,
     "samples_added": [
       {
-        "library": "libscelibressl3",
-        "nid": "JbsIdRVlYWU"
+        "library": "libscelibressl",
+        "nid": "EzFY3efXb00"
+      },
+      {
+        "library": "libscelibressl",
+        "nid": "TSJR67nYATI"
       },
       {
         "library": "libscelibressl3",
-        "nid": "cWqBZg61TEM"
+        "nid": "M+SsBSNvGtI"
       },
       {
         "library": "libscelibressl3",
-        "nid": "iGaFSwBTl3k"
+        "nid": "N74AbIsyK7E"
+      },
+      {
+        "library": "libscelibressl3",
+        "nid": "gUIxShnMe+w"
+      },
+      {
+        "library": "libscelibressl3",
+        "nid": "lg1xFrI4dw8"
+      },
+      {
+        "library": "libscelibressl3",
+        "nid": "p+Wom3zQQ1U"
       }
     ],
     "samples_changed": [
       {
-        "library": "libscelibressl3",
-        "nid": "1ryrjfs/7+w"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "3sV9ityMP2k"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "4oFlV7MHOPY"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "85KJaKnQnO4"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "Q07JwP9SMek"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "QC8THHPY2CQ"
-      },
-      {
-        "library": "libscelibressl3",
-        "nid": "XBDBPt6CqB0"
+        "library": "libsceaudioout",
+        "nid": "4J2sUJmuHZQ"
       }
     ],
     "samples_removed": [
       {
         "library": "libscelibressl3",
-        "nid": "2k6m8dF7sPc"
+        "nid": "88QdTuQS0oc"
       },
       {
         "library": "libscelibressl3",
-        "nid": "PGsWNnS7CE8"
+        "nid": "CSQDgq2Ziug"
+      },
+      {
+        "library": "libscelibressl3",
+        "nid": "VvDiRHz3WQk"
+      },
+      {
+        "library": "libscelibressl3",
+        "nid": "ufDDnJvofro"
       }
     ],
     "schema_version": 1,
-    "source_sha": "c1ed2035291d9612441f29b843293d80c36f4ad1"
+    "source_sha": "f8eb50667e39522b51ac691f8b6c197f1998167a"
   },
   "schema_version": 1,
   "source_revisions": {
-    "anyps5_main": "c1ed2035291d9612441f29b843293d80c36f4ad1",
+    "anyps5_main": "f8eb50667e39522b51ac691f8b6c197f1998167a",
     "ps5_320": "b2a77c09cd71c01f34c790cfbe98c751a13262ad"
   },
   "trends": [
@@ -21889,6 +21889,16 @@
       "indexed": 314038,
       "observed_at_utc": "2026-12-21T00:25:51+00:00",
       "open_pr_scanned": 1005,
+      "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
+      "qualified_unique_nids": 10749,
+      "strictly_verified_names": 39966
+    },
+    {
+      "anyps5_commit": "f8eb50667e39522b51ac691f8b6c197f1998167a",
+      "anyps5_main_matches": 19731,
+      "indexed": 314038,
+      "observed_at_utc": "2026-12-21T10:39:04+00:00",
+      "open_pr_scanned": 953,
       "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
       "qualified_unique_nids": 10749,
       "strictly_verified_names": 39966
