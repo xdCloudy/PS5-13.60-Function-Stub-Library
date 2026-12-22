@@ -4,7 +4,7 @@
   "explicit_export_alias_records": 4682,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 46736,
+  "observed_library_nid_records": 46737,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -886,7 +886,7 @@
       "definition_throwing": 2
     },
     "libscepad": {
-      "definition_nonthrowing_unvalidated": 68,
+      "definition_nonthrowing_unvalidated": 69,
       "definition_throwing": 154,
       "explicit_alias_no_visible_definition": 16
     },
@@ -1399,11 +1399,11 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "31693d34ac9361b81f77415e04a5ec7d84e817d0",
+  "source_sha": "c8d17ac48d5f0e7fe7e6e4be458ff4b77926611a",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 138,
-    "definition_nonthrowing_unvalidated": 23372,
+    "definition_nonthrowing_unvalidated": 23373,
     "definition_throwing": 18133,
     "explicit_alias_no_visible_definition": 4682
   }

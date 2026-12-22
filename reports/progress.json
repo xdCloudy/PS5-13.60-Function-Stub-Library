@@ -1,19 +1,19 @@
 {
   "generated_from": {
-    "anyps5_main_commit": "31693d34ac9361b81f77415e04a5ec7d84e817d0",
+    "anyps5_main_commit": "c8d17ac48d5f0e7fe7e6e4be458ff4b77926611a",
     "anyps5_open_prs": {
       "method": "Current PR heads cached by SHA with post-scan re-enumeration; missing/truncated patches, missing additions counts and GitHub's 3000-file cap fail closed. APS5_VABI and literal APS5_EXPORT identities are provisional reservations, not exhaustive symbol absence.",
-      "open_pr_cache_expired_or_closed": 68,
-      "open_pr_cached": 916,
+      "open_pr_cache_expired_or_closed": 97,
+      "open_pr_cached": 863,
       "open_pr_coverage_complete": false,
-      "open_pr_errors": 21,
-      "open_pr_newly_scanned": 44,
-      "open_pr_scanned": 960,
+      "open_pr_errors": 20,
+      "open_pr_newly_scanned": 103,
+      "open_pr_scanned": 966,
       "open_pr_snapshot_stable": true,
       "open_pr_stale_heads_invalidated": 0,
       "open_pr_symbol_coverage_complete": false,
-      "open_pr_total": 981,
-      "open_pr_unscanned": 21
+      "open_pr_total": 986,
+      "open_pr_unscanned": 20
     },
     "catalog_manifest_counts": {
       "firmware-13.60": 302338,
@@ -23,7 +23,7 @@
       "unresolved_or_withheld_names": 266953,
       "withheld_names": 2
     },
-    "generated_at_utc": "2026-12-22T02:42:33+00:00",
+    "generated_at_utc": "2026-12-22T10:17:55+00:00",
     "upstream_sync": "source-scanned"
   },
   "inventory": {
@@ -7190,13 +7190,13 @@
     "anyps5_main_tracked_source_records_live": 19731,
     "anyps5_main_tracked_unique_nids_live": 19724,
     "auto_imported_catalog_matching_proposals": 94,
-    "auto_imported_public_source_name_proposals": 21696,
-    "external_source_evidence_records": 42047,
+    "auto_imported_public_source_name_proposals": 21697,
+    "external_source_evidence_records": 42032,
     "fully_validated_saved_snapshot": 0,
     "locally_generated_saved_snapshot": 963,
     "main_nonthrowing_definition_record_matches": 3553,
     "main_throwing_marker_record_matches": 4585,
-    "new_upstream_nid_candidates_for_review": 22361,
+    "new_upstream_nid_candidates_for_review": 22354,
     "published_upstream_saved_snapshot": 0,
     "qualified_library_nid_records_recomputed": 13395,
     "qualified_records_outside_strict_rehash_gate": 1966,
@@ -7209,7 +7209,7 @@
     "source_names_withheld_by_safety_filter": 78,
     "statically_prepared_saved_snapshot": 963,
     "strictly_rehashed_qualified_unique_nids": 9158,
-    "upstream_source_definitions_seen": 42976,
+    "upstream_source_definitions_seen": 42977,
     "verified_catalog_identity_main_source_matches": 19731
   }
 }
