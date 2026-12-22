@@ -1,7 +1,7 @@
 {
   "assembly_definition_records": 412,
   "build_verified": null,
-  "explicit_export_alias_records": 4683,
+  "explicit_export_alias_records": 4682,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
   "observed_library_nid_records": 46736,
@@ -626,13 +626,13 @@
       "explicit_alias_no_visible_definition": 426
     },
     "libscelibressl": {
-      "definition_nonthrowing_unvalidated": 484,
-      "definition_throwing": 97
+      "definition_nonthrowing_unvalidated": 485,
+      "definition_throwing": 96
     },
     "libscelibressl3": {
-      "definition_nonthrowing_unvalidated": 489,
+      "definition_nonthrowing_unvalidated": 490,
       "definition_throwing": 29,
-      "explicit_alias_no_visible_definition": 326
+      "explicit_alias_no_visible_definition": 325
     },
     "libscelogindialog": {
       "definition_nonthrowing_unvalidated": 7
@@ -1399,12 +1399,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "f8eb50667e39522b51ac691f8b6c197f1998167a",
+  "source_sha": "31693d34ac9361b81f77415e04a5ec7d84e817d0",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 138,
-    "definition_nonthrowing_unvalidated": 23370,
-    "definition_throwing": 18134,
-    "explicit_alias_no_visible_definition": 4683
+    "definition_nonthrowing_unvalidated": 23372,
+    "definition_throwing": 18133,
+    "explicit_alias_no_visible_definition": 4682
   }
 }
