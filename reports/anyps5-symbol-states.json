@@ -631,8 +631,8 @@
       "definition_throwing": 96
     },
     "libscelibressl3": {
-      "definition_nonthrowing_unvalidated": 490,
-      "definition_throwing": 29,
+      "definition_nonthrowing_unvalidated": 492,
+      "definition_throwing": 27,
       "explicit_alias_no_visible_definition": 325
     },
     "libscelogindialog": {
@@ -1400,12 +1400,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "8500280e93c85a6181c14050b77d2179b2e11cd5",
+  "source_sha": "4076ef292c21eddfaca5270ab18c541406ff51f6",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 140,
-    "definition_nonthrowing_unvalidated": 25638,
-    "definition_throwing": 18120,
+    "definition_nonthrowing_unvalidated": 25640,
+    "definition_throwing": 18118,
     "explicit_alias_no_visible_definition": 4749
   }
 }

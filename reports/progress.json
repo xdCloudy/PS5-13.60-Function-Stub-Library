@@ -1,19 +1,19 @@
 {
   "generated_from": {
-    "anyps5_main_commit": "8500280e93c85a6181c14050b77d2179b2e11cd5",
+    "anyps5_main_commit": "4076ef292c21eddfaca5270ab18c541406ff51f6",
     "anyps5_open_prs": {
       "method": "Current PR heads cached by SHA with post-scan re-enumeration; missing/truncated patches, missing additions counts and GitHub's 3000-file cap fail closed. APS5_VABI and literal APS5_EXPORT identities are provisional reservations, not exhaustive symbol absence.",
-      "open_pr_cache_expired_or_closed": 182,
-      "open_pr_cached": 763,
+      "open_pr_cache_expired_or_closed": 93,
+      "open_pr_cached": 837,
       "open_pr_coverage_complete": false,
       "open_pr_errors": 18,
-      "open_pr_newly_scanned": 167,
-      "open_pr_scanned": 930,
-      "open_pr_snapshot_stable": true,
-      "open_pr_stale_heads_invalidated": 0,
+      "open_pr_newly_scanned": 135,
+      "open_pr_scanned": 972,
+      "open_pr_snapshot_stable": false,
+      "open_pr_stale_heads_invalidated": 10,
       "open_pr_symbol_coverage_complete": false,
-      "open_pr_total": 948,
-      "open_pr_unscanned": 18
+      "open_pr_total": 991,
+      "open_pr_unscanned": 19
     },
     "catalog_manifest_counts": {
       "firmware-13.60": 302338,
@@ -23,7 +23,7 @@
       "unresolved_or_withheld_names": 266953,
       "withheld_names": 2
     },
-    "generated_at_utc": "2026-12-23T01:26:23+00:00",
+    "generated_at_utc": "2026-12-23T10:05:08+00:00",
     "upstream_sync": "source-scanned"
   },
   "inventory": {
@@ -7191,12 +7191,12 @@
     "anyps5_main_tracked_unique_nids_live": 19724,
     "auto_imported_catalog_matching_proposals": 94,
     "auto_imported_public_source_name_proposals": 23949,
-    "external_source_evidence_records": 44283,
+    "external_source_evidence_records": 44587,
     "fully_validated_saved_snapshot": 0,
     "locally_generated_saved_snapshot": 963,
     "main_nonthrowing_definition_record_matches": 3553,
     "main_throwing_marker_record_matches": 4585,
-    "new_upstream_nid_candidates_for_review": 24605,
+    "new_upstream_nid_candidates_for_review": 24909,
     "published_upstream_saved_snapshot": 0,
     "qualified_library_nid_records_recomputed": 13395,
     "qualified_records_outside_strict_rehash_gate": 1966,

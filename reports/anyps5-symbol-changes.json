@@ -1,71 +1,22 @@
 {
-  "added": 2,
+  "added": 0,
   "baseline_only": false,
-  "changed_source_classifications": 12,
+  "changed_source_classifications": 2,
   "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-  "previous_source_sha": "151dc7d3836e01910cb44da3fa7f72b9ef33fc84",
+  "previous_source_sha": "8500280e93c85a6181c14050b77d2179b2e11cd5",
   "removed": 0,
-  "samples_added": [
-    {
-      "library": "libscejsc",
-      "nid": "U4z4meVibxg"
-    },
-    {
-      "library": "libscenkwebkit",
-      "nid": "M3HcaiW8Zww"
-    }
-  ],
+  "samples_added": [],
   "samples_changed": [
     {
-      "library": "libsceaudiopropagation",
-      "nid": "BbOT4vBwAjs"
+      "library": "libscelibressl3",
+      "nid": "NpCxzSXSaeg"
     },
     {
-      "library": "libsceaudiopropagation",
-      "nid": "H3jQMpRiSlY"
-    },
-    {
-      "library": "libsceaudiopropagation",
-      "nid": "KK3RRZeozTI"
-    },
-    {
-      "library": "libsceaudiopropagation",
-      "nid": "ZSdiF+pXrF8"
-    },
-    {
-      "library": "libsceaudiopropagation",
-      "nid": "fhMkXxnE8aw"
-    },
-    {
-      "library": "libsceaudiopropagation",
-      "nid": "laU0fM/tTsc"
-    },
-    {
-      "library": "libsceaudiopropagation",
-      "nid": "nWF2DH3Fbc4"
-    },
-    {
-      "library": "libsceaudiopropagation",
-      "nid": "xE7exuiNLQ4"
-    },
-    {
-      "library": "libscegnmdriver",
-      "nid": "+xuDhxlWRPg"
-    },
-    {
-      "library": "libscegnmdriver",
-      "nid": "HHo1BAljZO8"
-    },
-    {
-      "library": "libwebrtc",
-      "nid": "3fjX8ExlbFE"
-    },
-    {
-      "library": "libwebrtc",
-      "nid": "GEB0RecGLfQ"
+      "library": "libscelibressl3",
+      "nid": "qbTTXtMbAF4"
     }
   ],
   "samples_removed": [],
   "schema_version": 1,
-  "source_sha": "8500280e93c85a6181c14050b77d2179b2e11cd5"
+  "source_sha": "4076ef292c21eddfaca5270ab18c541406ff51f6"
 }
