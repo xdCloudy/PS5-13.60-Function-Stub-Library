@@ -4,7 +4,7 @@
   "explicit_export_alias_records": 4749,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 49056,
+  "observed_library_nid_records": 49058,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -196,8 +196,7 @@
       "explicit_alias_no_visible_definition": 45
     },
     "libsceaudiopropagation": {
-      "definition_nonthrowing_unvalidated": 33,
-      "definition_throwing": 8,
+      "definition_nonthrowing_unvalidated": 41,
       "explicit_alias_no_visible_definition": 4
     },
     "libsceaudiosystem": {
@@ -484,8 +483,8 @@
       "explicit_alias_no_visible_definition": 7
     },
     "libscegnmdriver": {
-      "definition_nonthrowing_unvalidated": 105,
-      "definition_throwing": 12
+      "definition_nonthrowing_unvalidated": 107,
+      "definition_throwing": 10
     },
     "libscegnmdrivercompat1": {
       "definition_nonthrowing_unvalidated": 1,
@@ -594,7 +593,7 @@
       "explicit_alias_no_visible_definition": 3
     },
     "libscejsc": {
-      "definition_nonthrowing_unvalidated": 226,
+      "definition_nonthrowing_unvalidated": 227,
       "definition_throwing": 546,
       "explicit_alias_no_visible_definition": 24
     },
@@ -737,7 +736,7 @@
     "libscenkwebkit": {
       "assembly_definition_unvalidated": 402,
       "declaration_without_visible_definition": 1,
-      "definition_nonthrowing_unvalidated": 4451,
+      "definition_nonthrowing_unvalidated": 4452,
       "definition_throwing": 6754,
       "explicit_alias_no_visible_definition": 475
     },
@@ -1382,8 +1381,8 @@
       "definition_nonthrowing_unvalidated": 5
     },
     "libwebrtc": {
-      "definition_nonthrowing_unvalidated": 649,
-      "definition_throwing": 42,
+      "definition_nonthrowing_unvalidated": 651,
+      "definition_throwing": 40,
       "explicit_alias_no_visible_definition": 8
     },
     "libwvoec": {
@@ -1401,12 +1400,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "151dc7d3836e01910cb44da3fa7f72b9ef33fc84",
+  "source_sha": "8500280e93c85a6181c14050b77d2179b2e11cd5",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 140,
-    "definition_nonthrowing_unvalidated": 25624,
-    "definition_throwing": 18132,
+    "definition_nonthrowing_unvalidated": 25638,
+    "definition_throwing": 18120,
     "explicit_alias_no_visible_definition": 4749
   }
 }
