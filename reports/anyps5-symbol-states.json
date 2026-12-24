@@ -4,7 +4,7 @@
   "explicit_export_alias_records": 4750,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 49069,
+  "observed_library_nid_records": 49074,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -538,8 +538,8 @@
     },
     "libsceicu": {
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 1330,
-      "definition_throwing": 1607,
+      "definition_nonthrowing_unvalidated": 1344,
+      "definition_throwing": 1593,
       "explicit_alias_no_visible_definition": 393
     },
     "libsceidu": {
@@ -622,7 +622,7 @@
     "libscelibcinternal": {
       "assembly_definition_unvalidated": 1,
       "declaration_without_visible_definition": 4,
-      "definition_nonthrowing_unvalidated": 1000,
+      "definition_nonthrowing_unvalidated": 1004,
       "definition_throwing": 243,
       "explicit_alias_no_visible_definition": 426
     },
@@ -723,7 +723,7 @@
     },
     "libscengs2.native": {
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 147,
+      "definition_nonthrowing_unvalidated": 148,
       "definition_throwing": 8
     },
     "libscenkweb": {
@@ -1368,7 +1368,8 @@
       "explicit_alias_no_visible_definition": 53
     },
     "libscewkfontconfig": {
-      "definition_throwing": 5
+      "definition_nonthrowing_unvalidated": 2,
+      "definition_throwing": 3
     },
     "libsceworkspace": {
       "definition_throwing": 18
@@ -1400,12 +1401,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "e668c9975bbae9515acd666dd143b5748d735ce2",
+  "source_sha": "4f1f0cd28b247ff0ff1e1d086e467a530bf479ab",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 140,
-    "definition_nonthrowing_unvalidated": 25653,
-    "definition_throwing": 18115,
+    "definition_nonthrowing_unvalidated": 25674,
+    "definition_throwing": 18099,
     "explicit_alias_no_visible_definition": 4750
   }
 }
