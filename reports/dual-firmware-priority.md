@@ -9,8 +9,8 @@ Exact guest ABI is needed to claim returning behaviour, not to propose an explic
 | Status | Count |
 |---|---:|
 | historical_or_unqualified | 9452 |
-| priority_candidates | 692 |
-| source_symbol_already_observed | 8417 |
+| priority_candidates | 702 |
+| source_symbol_already_observed | 8407 |
 | source_symbol_in_other_provider | 2277 |
 
 ## Highest-volume libraries
@@ -19,7 +19,7 @@ Exact guest ABI is needed to claim returning behaviour, not to propose an explic
 |---|---:|---:|---:|
 | libSceNpCommon | 238 | 344 | 582 |
 | libSceNKWebKit | 2 | 82 | 84 |
-| libSceIcu | 19 | 0 | 19 |
+| libSceIcu | 29 | 0 | 29 |
 | libSceJsc | 2 | 2 | 4 |
 | libSceAgc | 0 | 2 | 2 |
 | libSceNgs2 | 0 | 1 | 1 |
@@ -28,18 +28,28 @@ Exact guest ABI is needed to claim returning behaviour, not to propose an explic
 
 | Library | Symbol | NID | Source class | SDK header hint |
 |---|---|---|---|---|
+| libSceIcu | ucnv_reset | 5O8bmW45o0U | dual_3.20_and_13.60 | none |
+| libSceIcu | ucnv_fromUnicode | 6ZIjQAWKeRs | dual_3.20_and_13.60 | none |
 | libSceIcu | unorm2_isNormalized | 7ETpt3V2fEU | dual_3.20_and_13.60 | none |
+| libSceIcu | ucnv_getName | 7pCOClUrUmM | dual_3.20_and_13.60 | none |
+| libSceIcu | ucnv_open | AKenFQbXGE0 | dual_3.20_and_13.60 | none |
 | libSceIcu | unorm2_getRawDecomposition | B8jGs8D+GHY | dual_3.20_and_13.60 | none |
 | libSceIcu | unorm2_getNFDInstance | Drupl3SzOhM | dual_3.20_and_13.60 | none |
 | libSceIcu | uloc_addLikelySubtags | HQ6DCQrAXD4 | dual_3.20_and_13.60 | none |
 | libSceIcu | u_tolower | I7A4lT+s9h8 | dual_3.20_and_13.60 | none |
 | libSceIcu | uloc_countAvailable | J5lZTL2H6Aw | dual_3.20_and_13.60 | none |
+| libSceIcu | ucnv_close | JTIHqYZFMQE | dual_3.20_and_13.60 | none |
+| libSceIcu | ucnv_setSubstChars | Ku0Rs703XaI | dual_3.20_and_13.60 | none |
+| libSceIcu | ucnv_toUChars | LvSzmTZ0Mss | dual_3.20_and_13.60 | none |
+| libSceIcu | ucnv_toUnicode | O1eMKYxVlTs | dual_3.20_and_13.60 | none |
 | libSceIcu | ublock_getCode | Oi8niAD8r1M | dual_3.20_and_13.60 | none |
 | libSceIcu | uscript_hasScript | PWK6yVIGNuY | dual_3.20_and_13.60 | none |
 | libSceIcu | unorm2_normalize | eMM8e4yA3AU | dual_3.20_and_13.60 | none |
 | libSceIcu | u_totitle | f4x1+G7t6eY | dual_3.20_and_13.60 | none |
 | libSceIcu | uscript_getScript | fiX2RRLQhak | dual_3.20_and_13.60 | none |
+| libSceIcu | ucnv_setFallback | iEe61PaW1pg | dual_3.20_and_13.60 | none |
 | libSceIcu | unorm2_getNFCInstance | ikNH4c6kdMw | dual_3.20_and_13.60 | none |
+| libSceIcu | ucnv_convertEx | lPKKDtEmEgM | dual_3.20_and_13.60 | none |
 | libSceIcu | udata_setFileAccess | mCyTdtewGpk | dual_3.20_and_13.60 | none |
 | libSceIcu | utext_openUChars | o9+yMOok2Zs | dual_3.20_and_13.60 | none |
 | libSceIcu | u_toupper | rpv+luk5Ye0 | dual_3.20_and_13.60 | none |
@@ -93,16 +103,6 @@ Exact guest ABI is needed to claim returning behaviour, not to propose an explic
 | libSceNpCommon | _ZN3sce2np4Path6SetStrEPKcm | AcG6blobOQE | dual_3.20_and_13.60 | none |
 | libSceNpCommon | _ZNK3sce2np10JsonNumber6GetNumEPl | Agsyrf4L8uA | dual_3.20_and_13.60 | none |
 | libSceNpCommon | _ZN3sce2np10JsonParserD2Ev | AvvE5A5A6ZA | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZN3sce2np9JsonValue13GetFieldValueEPKc | BDie4qEtKuA | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZN3sce2np3ipc17ServiceIpmiClient17invokeInitServiceEi | BJCXJJCi0Zc | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZNK3sce2np8JsonBool7GetBoolEv | Bd7bMuLrAqE | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZN3sce2np7CalloutC2EPNS0_14CalloutContextE | Bpay3NjseSU | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZN3sce2np4Path5ClearEv | BqFx1VLEMPk | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZN3sce2np14CalloutContext7DestroyEv | C282U0P6Nwg | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZNK3sce2np3ipc17ServiceIpmiClient6IsInitEv | C8SMKrvRkl8 | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZN3sce2np10JsonParser5ParseEPKcm | CDzSgHA6hWg | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZNK3sce2np10JsonNumber5CloneEP16SceNpAllocatorEx | COxqqhvLSyM | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZN3sce2np9WorkQueue6IsInitEv | CznMfhTIvVY | dual_3.20_and_13.60 | none |
 
 None of these are independently validated as guest ABI. Public SDK header names
 and 3.20 forwarding entries do not establish the correct guest ABI or behaviour.
