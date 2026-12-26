@@ -4,7 +4,7 @@
   "explicit_export_alias_records": 4664,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 49050,
+  "observed_library_nid_records": 49055,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -13,8 +13,8 @@
     "libc": {
       "assembly_definition_unvalidated": 4,
       "declaration_without_visible_definition": 7,
-      "definition_nonthrowing_unvalidated": 2504,
-      "definition_throwing": 7,
+      "definition_nonthrowing_unvalidated": 2506,
+      "definition_throwing": 5,
       "explicit_alias_no_visible_definition": 12
     },
     "libcairo": {
@@ -378,8 +378,7 @@
       "definition_throwing": 4
     },
     "libscedtsenc": {
-      "definition_nonthrowing_unvalidated": 6,
-      "definition_throwing": 1
+      "definition_nonthrowing_unvalidated": 7
     },
     "libsceeditmp4": {
       "definition_nonthrowing_unvalidated": 2,
@@ -538,8 +537,8 @@
     },
     "libsceicu": {
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 1438,
-      "definition_throwing": 1506,
+      "definition_nonthrowing_unvalidated": 1447,
+      "definition_throwing": 1498,
       "explicit_alias_no_visible_definition": 334
     },
     "libsceidu": {
@@ -722,7 +721,7 @@
     },
     "libscengs2.native": {
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 148,
+      "definition_nonthrowing_unvalidated": 150,
       "definition_throwing": 8
     },
     "libscenkweb": {
@@ -1391,7 +1390,8 @@
       "explicit_alias_no_visible_definition": 77
     },
     "party": {
-      "definition_throwing": 26
+      "definition_nonthrowing_unvalidated": 11,
+      "definition_throwing": 17
     },
     "ulobjmgr": {
       "definition_nonthrowing_unvalidated": 4,
@@ -1401,12 +1401,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "a650fa67b33c3d8798d1169ed2fd4ae226cb0336",
+  "source_sha": "a1ccaabbaf18a24bba096660c3872c154823a54f",
   "states": {
     "assembly_definition_unvalidated": 411,
     "declaration_without_visible_definition": 139,
-    "definition_nonthrowing_unvalidated": 25902,
-    "definition_throwing": 17934,
+    "definition_nonthrowing_unvalidated": 25927,
+    "definition_throwing": 17914,
     "explicit_alias_no_visible_definition": 4664
   }
 }

@@ -2,7 +2,7 @@
 
 All figures come from the canonical inventory and generated source observations. A known function is not necessarily a working function.
 
-**Last refresh:** 2026-12-26T10:03:26+00:00 (scheduled polling, not instantaneous).
+**Last refresh:** 2026-12-26T17:42:38+00:00 (scheduled polling, not instantaneous).
 
 ## A. Discovery
 
@@ -823,8 +823,8 @@ All figures come from the canonical inventory and generated source observations.
 | qualified unique nids | 10,749 | Source-backed or canonical classification |
 | strict qualified unique nids | 9,158 | Source-backed or canonical classification |
 | anyps5 main definition matches | 19,721 | Source-backed or canonical classification |
-| anyps5 throwing marker | 9,950 | Source-backed or canonical classification |
-| anyps5 nonthrowing body | 9,771 | Source-backed or canonical classification |
+| anyps5 throwing marker | 9,949 | Source-backed or canonical classification |
+| anyps5 nonthrowing body | 9,772 | Source-backed or canonical classification |
 | open pr qualified partial | 3 | Source-backed or canonical classification |
 | snapshot locally prepared stubs | 963 | Saved snapshot, not live |
 | snapshot fully validated stubs | 0 | Saved snapshot, not live |
@@ -835,8 +835,8 @@ All figures come from the canonical inventory and generated source observations.
 
 ### AnyPS5 changes since the previous revision
 
-Previous SHA: fd67a5410eaeea963f4e97e51947f93242528f26
-Added identities: 11; removed: 6; changed source classifications: 38.
+Previous SHA: a650fa67b33c3d8798d1169ed2fd4ae226cb0336
+Added identities: 5; removed: 0; changed source classifications: 23.
 These values do not verify implementation changes or runtime behaviour.
 
 ## D. Ownership classifications
@@ -903,12 +903,12 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Signal | Value |
 |---|---|
-| last refresh utc | 2026-12-26T10:03:26+00:00 |
-| pr scanned | 780 |
-| pr total | 796 |
+| last refresh utc | 2026-12-26T17:42:38+00:00 |
+| pr scanned | 915 |
+| pr total | 931 |
 | pr complete | 0 |
 | pr errors | 16 |
-| anyps5 symbol observations | 49,050 |
+| anyps5 symbol observations | 49,055 |
 | anyps5 declarations only | 139 |
 | anyps5 explicit alias records | 4,664 |
 | anyps5 assembly definition records | 412 |
@@ -921,7 +921,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | source 320 review items | 10,846 |
 | source 320 canonical auto changes | 0 |
 | source 320 statuses | {"already_indexed_and_named": 28312, "ownership_review_required": 4868, "withheld": 118} |
-| anyps5 public source proposals | 24,037 |
+| anyps5 public source proposals | 24,042 |
 | anyps5 withheld names | 78 |
 | overlap publication safe | 0 |
 
@@ -929,7 +929,6 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Observed at (UTC) | Indexed | Strictly verified names | AnyPS5 main source matches | Open PR heads scanned |
 |---|---:|---:|---:|---:|
-| 2026-12-20T05:04:26+00:00 | 314,038 | 39,966 | 19,731 | 991 |
 | 2026-12-20T12:21:03+00:00 | 314,038 | 39,966 | 19,731 | 1,003 |
 | 2026-12-20T19:21:58+00:00 | 314,038 | 39,966 | 19,731 | 999 |
 | 2026-12-21T00:25:51+00:00 | 314,038 | 39,966 | 19,731 | 1,005 |
@@ -949,6 +948,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | 2026-12-25T18:45:20+00:00 | 314,038 | 39,966 | 19,721 | 738 |
 | 2026-12-26T01:13:34+00:00 | 314,038 | 39,966 | 19,721 | 747 |
 | 2026-12-26T10:03:26+00:00 | 314,038 | 39,966 | 19,721 | 780 |
+| 2026-12-26T17:42:38+00:00 | 314,038 | 39,966 | 19,721 | 915 |
 
 ### Coverage denominators
 
