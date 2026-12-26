@@ -4,8 +4,8 @@ Read-only identity/evidence triage. This is NOT approval to generate,
 implement, submit, or merge AnyPS5 stubs.
 
 Original 3.20 source: DNNDHH/PS5-3.20_Libs @ b2a77c09cd71c01f34c790cfbe98c751a13262ad
-13.60 catalogue: xdCloudy/PS5-13.60-Function-Stub-Library @ 4b7b822e8fbb4b39b4e490d3fb74d382ec02d3fe
-AnyPS5 comparison snapshot: fd67a5410eaeea963f4e97e51947f93242528f26
+13.60 catalogue: xdCloudy/PS5-13.60-Function-Stub-Library @ 80d16ef4755789367568ff6f70b03e9dba7f6980
+AnyPS5 comparison snapshot: a1ccaabbaf18a24bba096660c3872c154823a54f
 Complete upstream open PR snapshot: False
 
 ## Classification counts
