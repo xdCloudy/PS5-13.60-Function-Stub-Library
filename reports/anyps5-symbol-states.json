@@ -1,10 +1,10 @@
 {
   "assembly_definition_records": 411,
   "build_verified": null,
-  "explicit_export_alias_records": 4631,
+  "explicit_export_alias_records": 4630,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 49749,
+  "observed_library_nid_records": 49816,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -13,7 +13,7 @@
     "libc": {
       "assembly_definition_unvalidated": 3,
       "declaration_without_visible_definition": 7,
-      "definition_nonthrowing_unvalidated": 2871,
+      "definition_nonthrowing_unvalidated": 2873,
       "definition_throwing": 5,
       "explicit_alias_no_visible_definition": 12
     },
@@ -48,8 +48,8 @@
     "libkernel": {
       "assembly_definition_unvalidated": 4,
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 1518,
-      "definition_throwing": 22,
+      "definition_nonthrowing_unvalidated": 1519,
+      "definition_throwing": 21,
       "explicit_alias_no_visible_definition": 1
     },
     "libkernel_sys": {
@@ -114,7 +114,7 @@
       "definition_throwing": 254
     },
     "libsceagc": {
-      "definition_nonthrowing_unvalidated": 250,
+      "definition_nonthrowing_unvalidated": 251,
       "definition_throwing": 3
     },
     "libsceagcdriver": {
@@ -131,12 +131,12 @@
       "definition_nonthrowing_unvalidated": 3
     },
     "libsceajm.native": {
-      "definition_nonthrowing_unvalidated": 42,
+      "definition_nonthrowing_unvalidated": 57,
       "definition_throwing": 13,
       "explicit_alias_no_visible_definition": 7
     },
     "libsceajmi": {
-      "definition_nonthrowing_unvalidated": 24,
+      "definition_nonthrowing_unvalidated": 39,
       "definition_throwing": 2,
       "explicit_alias_no_visible_definition": 4
     },
@@ -434,7 +434,7 @@
     },
     "libscefreetype": {
       "declaration_without_visible_definition": 7,
-      "definition_nonthrowing_unvalidated": 181,
+      "definition_nonthrowing_unvalidated": 183,
       "definition_throwing": 8
     },
     "libscefreetypeol": {
@@ -482,7 +482,7 @@
       "explicit_alias_no_visible_definition": 7
     },
     "libscegnmdriver": {
-      "definition_nonthrowing_unvalidated": 108,
+      "definition_nonthrowing_unvalidated": 119,
       "definition_throwing": 9
     },
     "libscegnmdrivercompat1": {
@@ -537,8 +537,8 @@
     },
     "libsceicu": {
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 1497,
-      "definition_throwing": 1455,
+      "definition_nonthrowing_unvalidated": 1537,
+      "definition_throwing": 1436,
       "explicit_alias_no_visible_definition": 334
     },
     "libsceidu": {
@@ -629,9 +629,9 @@
       "definition_throwing": 90
     },
     "libscelibressl3": {
-      "definition_nonthrowing_unvalidated": 508,
+      "definition_nonthrowing_unvalidated": 509,
       "definition_throwing": 27,
-      "explicit_alias_no_visible_definition": 315
+      "explicit_alias_no_visible_definition": 314
     },
     "libscelogindialog": {
       "definition_nonthrowing_unvalidated": 7
@@ -1192,8 +1192,8 @@
       "definition_nonthrowing_unvalidated": 7
     },
     "libsceuserservice": {
-      "definition_nonthrowing_unvalidated": 46,
-      "definition_throwing": 649,
+      "definition_nonthrowing_unvalidated": 48,
+      "definition_throwing": 647,
       "explicit_alias_no_visible_definition": 109
     },
     "libscevcodec": {
@@ -1401,12 +1401,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "c112998cb484f97584aea97d4b0849ded1d21db6",
+  "source_sha": "192941634f41bddf7708d3497bfc19f2e00804a0",
   "states": {
     "assembly_definition_unvalidated": 410,
     "declaration_without_visible_definition": 139,
-    "definition_nonthrowing_unvalidated": 26746,
-    "definition_throwing": 17823,
-    "explicit_alias_no_visible_definition": 4631
+    "definition_nonthrowing_unvalidated": 26836,
+    "definition_throwing": 17801,
+    "explicit_alias_no_visible_definition": 4630
   }
 }
