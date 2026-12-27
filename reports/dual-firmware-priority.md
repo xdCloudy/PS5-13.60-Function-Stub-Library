@@ -9,8 +9,8 @@ Exact guest ABI is needed to claim returning behaviour, not to propose an explic
 | Status | Count |
 |---|---:|
 | historical_or_unqualified | 9452 |
-| priority_candidates | 702 |
-| source_symbol_already_observed | 8407 |
+| priority_candidates | 703 |
+| source_symbol_already_observed | 8406 |
 | source_symbol_in_other_provider | 2277 |
 
 ## Highest-volume libraries
@@ -19,7 +19,7 @@ Exact guest ABI is needed to claim returning behaviour, not to propose an explic
 |---|---:|---:|---:|
 | libSceNpCommon | 238 | 344 | 582 |
 | libSceNKWebKit | 2 | 82 | 84 |
-| libSceIcu | 29 | 0 | 29 |
+| libSceIcu | 30 | 0 | 30 |
 | libSceJsc | 2 | 2 | 4 |
 | libSceAgc | 0 | 2 | 2 |
 | libSceNgs2 | 0 | 1 | 1 |
@@ -57,6 +57,7 @@ Exact guest ABI is needed to claim returning behaviour, not to propose an explic
 | libSceIcu | uloc_setKeywordValue | sw98L1MbqpM | dual_3.20_and_13.60 | none |
 | libSceIcu | udata_setCommonData | wHZwCpZVcGI | dual_3.20_and_13.60 | none |
 | libSceIcu | uloc_minimizeSubtags | yb9tILRzD1k | dual_3.20_and_13.60 | none |
+| libSceIcu | utext_openConstUnicodeString | yc1XEzBopCw | dual_3.20_and_13.60 | none |
 | libSceJsc | _ZNK3WTF17double_conversion23DoubleToStringConverter13ToExponentialEdiPNS0_13StringBuilderE | 9qxUiFlS1A4 | dual_3.20_and_13.60 | none |
 | libSceJsc | _ZN3WTF17double_conversion23DoubleToStringConverter19EcmaScriptConverterEv | vYLd9fXeOkc | dual_3.20_and_13.60 | none |
 | libSceNKWebKit | _ZNK3WTF17double_conversion23DoubleToStringConverter13ToExponentialEdiPNS0_13StringBuilderE | 9qxUiFlS1A4 | dual_3.20_and_13.60 | none |
@@ -102,7 +103,6 @@ Exact guest ABI is needed to claim returning behaviour, not to propose an explic
 | libSceNpCommon | _ZN3sce2np10JsonParser4InitEPK7JsonDefPNS1_12EventHandlerE | AGadQiCfKDY | dual_3.20_and_13.60 | none |
 | libSceNpCommon | _ZN3sce2np4Path6SetStrEPKcm | AcG6blobOQE | dual_3.20_and_13.60 | none |
 | libSceNpCommon | _ZNK3sce2np10JsonNumber6GetNumEPl | Agsyrf4L8uA | dual_3.20_and_13.60 | none |
-| libSceNpCommon | _ZN3sce2np10JsonParserD2Ev | AvvE5A5A6ZA | dual_3.20_and_13.60 | none |
 
 None of these are independently validated as guest ABI. Public SDK header names
 and 3.20 forwarding entries do not establish the correct guest ABI or behaviour.
