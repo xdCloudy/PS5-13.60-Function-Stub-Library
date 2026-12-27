@@ -2,7 +2,7 @@
 
 All figures come from the canonical inventory and generated source observations. A known function is not necessarily a working function.
 
-**Last refresh:** 2026-12-26T21:52:48+00:00 (scheduled polling, not instantaneous).
+**Last refresh:** 2026-12-27T05:48:48+00:00 (scheduled polling, not instantaneous).
 
 ## A. Discovery
 
@@ -27,7 +27,7 @@ All figures come from the canonical inventory and generated source observations.
 | SystemReactiveLinq | 26,351 | 0 | 0 | 0 | 0 | 0 | 26,351 |
 | mscorlib | 23,708 | 312 | 375 | 312 | 0 | 0 | 23,335 |
 | SystemCore | 19,731 | 0 | 0 | 0 | 0 | 0 | 19,731 |
-| libSceNKWebKit | 15,665 | 10,135 | 12,110 | 10,271 | 8,807 | 3 | 6,829 |
+| libSceNKWebKit | 15,665 | 10,135 | 12,110 | 10,271 | 8,807 | 43 | 6,829 |
 | ScePlayStationPUI | 17,872 | 0 | 0 | 0 | 0 | 0 | 17,872 |
 | ReactNativePUI | 10,924 | 0 | 0 | 0 | 0 | 0 | 10,924 |
 | System | 10,621 | 0 | 0 | 0 | 0 | 0 | 10,621 |
@@ -80,7 +80,7 @@ All figures come from the canonical inventory and generated source observations.
 | SceVshShellUIQuickImageEdit | 981 | 0 | 0 | 0 | 0 | 0 | 981 |
 | libmonosgen-2.0 | 0 | 817 | 963 | 817 | 0 | 0 | 0 |
 | MonoDataSqlite | 898 | 0 | 0 | 0 | 0 | 0 | 898 |
-| libSceIcu | 298 | 556 | 813 | 692 | 36 | 0 | 42 |
+| libSceIcu | 298 | 556 | 813 | 692 | 35 | 0 | 42 |
 | SceVshShellUIVisionRecognition | 822 | 0 | 0 | 0 | 0 | 0 | 822 |
 | ReactNativeComponentsVsh | 820 | 0 | 0 | 0 | 0 | 0 | 820 |
 | libdiscord | 802 | 0 | 0 | 0 | 0 | 0 | 802 |
@@ -822,10 +822,10 @@ All figures come from the canonical inventory and generated source observations.
 |---|---:|---|
 | qualified unique nids | 10,749 | Source-backed or canonical classification |
 | strict qualified unique nids | 9,158 | Source-backed or canonical classification |
-| anyps5 main definition matches | 19,721 | Source-backed or canonical classification |
-| anyps5 throwing marker | 9,948 | Source-backed or canonical classification |
-| anyps5 nonthrowing body | 9,773 | Source-backed or canonical classification |
-| open pr qualified partial | 3 | Source-backed or canonical classification |
+| anyps5 main definition matches | 19,720 | Source-backed or canonical classification |
+| anyps5 throwing marker | 9,937 | Source-backed or canonical classification |
+| anyps5 nonthrowing body | 9,783 | Source-backed or canonical classification |
+| open pr qualified partial | 43 | Source-backed or canonical classification |
 | snapshot locally prepared stubs | 963 | Saved snapshot, not live |
 | snapshot fully validated stubs | 0 | Saved snapshot, not live |
 | build verified live | unknown | Not measured; never inferred from source bodies |
@@ -835,8 +835,8 @@ All figures come from the canonical inventory and generated source observations.
 
 ### AnyPS5 changes since the previous revision
 
-Previous SHA: a1ccaabbaf18a24bba096660c3872c154823a54f
-Added identities: 647; removed: 1; changed source classifications: 3.
+Previous SHA: 1472ca4ab81c0f1832de5edab42386654f85eae8
+Added identities: 117; removed: 69; changed source classifications: 117.
 These values do not verify implementation changes or runtime behaviour.
 
 ## D. Ownership classifications
@@ -860,7 +860,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 |---|---:|---:|---:|---:|
 | libSceJsc | 2,393 | 2,951 | 1,331 | 0 |
 | libSceNpCommon | 338 | 782 | 12 | 0 |
-| libSceIcu | 36 | 72 | 42 | 0 |
+| libSceIcu | 37 | 72 | 42 | 0 |
 | libSceSaveData | 8 | 8 | 18 | 0 |
 | libSceFontGs | 5 | 8 | 4 | 0 |
 | libSceAjm | 3 | 3 | 8 | 0 |
@@ -903,14 +903,14 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Signal | Value |
 |---|---|
-| last refresh utc | 2026-12-26T21:52:48+00:00 |
-| pr scanned | 952 |
-| pr total | 968 |
+| last refresh utc | 2026-12-27T05:48:48+00:00 |
+| pr scanned | 963 |
+| pr total | 980 |
 | pr complete | 0 |
-| pr errors | 16 |
-| anyps5 symbol observations | 49,701 |
+| pr errors | 17 |
+| anyps5 symbol observations | 49,749 |
 | anyps5 declarations only | 139 |
-| anyps5 explicit alias records | 4,664 |
+| anyps5 explicit alias records | 4,631 |
 | anyps5 assembly definition records | 411 |
 | anyps5 export registration verified | unknown |
 | source 320 files | 275 |
@@ -921,15 +921,14 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | source 320 review items | 10,846 |
 | source 320 canonical auto changes | 0 |
 | source 320 statuses | {"already_indexed_and_named": 28312, "ownership_review_required": 4868, "withheld": 118} |
-| anyps5 public source proposals | 24,689 |
-| anyps5 withheld names | 78 |
+| anyps5 public source proposals | 24,770 |
+| anyps5 withheld names | 79 |
 | overlap publication safe | 0 |
 
 ### Actual progress trend
 
 | Observed at (UTC) | Indexed | Strictly verified names | AnyPS5 main source matches | Open PR heads scanned |
 |---|---:|---:|---:|---:|
-| 2026-12-20T19:21:58+00:00 | 314,038 | 39,966 | 19,731 | 999 |
 | 2026-12-21T00:25:51+00:00 | 314,038 | 39,966 | 19,731 | 1,005 |
 | 2026-12-21T10:39:04+00:00 | 314,038 | 39,966 | 19,731 | 953 |
 | 2026-12-21T21:06:09+00:00 | 314,038 | 39,966 | 19,731 | 984 |
@@ -949,6 +948,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | 2026-12-26T10:03:26+00:00 | 314,038 | 39,966 | 19,721 | 780 |
 | 2026-12-26T17:42:38+00:00 | 314,038 | 39,966 | 19,721 | 915 |
 | 2026-12-26T21:52:48+00:00 | 314,038 | 39,966 | 19,721 | 952 |
+| 2026-12-27T05:48:48+00:00 | 314,038 | 39,966 | 19,720 | 963 |
 
 ### Coverage denominators
 
