@@ -1,192 +1,22 @@
 {
-  "added": 15,
+  "added": 2,
   "baseline_only": false,
-  "changed_source_classifications": 28,
+  "changed_source_classifications": 0,
   "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-  "previous_source_sha": "192941634f41bddf7708d3497bfc19f2e00804a0",
-  "removed": 1,
+  "previous_source_sha": "d16cf11303072e2e59b4cf798950903904ad1c66",
+  "removed": 0,
   "samples_added": [
     {
+      "library": "libc",
+      "nid": "I43fvJAt+D4"
+    },
+    {
       "library": "libkernel",
-      "nid": "V/DUYmkNleQ"
-    },
-    {
-      "library": "libsceagc",
-      "nid": "f7ovBPAG1RU"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "0bBux4B9WT4"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "9Lge+FHTMYE"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "JlqIValvMKM"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "K6JphzOV+Bc"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "QfnHNKdP0ew"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "S/p/9FkoKJc"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "SNabZTdIXg4"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "ScnvOVMN4WQ"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "TK2ShYvKQBs"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "WVuH6TotDr8"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "n9Tat4pvGaA"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "cYecVj0XjRI"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "nBwAUlUjRxc"
+      "nid": "0Dot5U5zX30"
     }
   ],
-  "samples_changed": [
-    {
-      "library": "libc",
-      "nid": "AdlQu2h1j2M"
-    },
-    {
-      "library": "libc",
-      "nid": "rGKMpsuI2ks"
-    },
-    {
-      "library": "libsceampr",
-      "nid": "touqMEt6qXQ"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "9QCgsnIQapc"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "9mxuMtuv0Fc"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "POUR4vQt55c"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "PhMA3YEa0c4"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "evAe2ew0Tks"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "gx9sFPhzDnI"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "jLbWwxi+QgA"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "lcD4wRUd7Bw"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "rTXGhDe8pV8"
-    },
-    {
-      "library": "libsceicu",
-      "nid": "uLKds8Z2M4k"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "/F3z0DF32Fw"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "01IKkgXrFxs"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "0YfwqGopI4c"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "0Zix0+Zcx2k"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "0ggQR1NjDCY"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "6FsIeMre8Q8"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "87OOTOeB8pE"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "BV8Pb6uxFqE"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "PcudeTUiShQ"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "T/uddfL1AmI"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "cz5x0BcGOZ8"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "iQoJc7qieSk"
-    },
-    {
-      "library": "libscejsc",
-      "nid": "s+42ELWxjCI"
-    },
-    {
-      "library": "libscesystemservice",
-      "nid": "ZNIuJjqdtgI"
-    },
-    {
-      "library": "libscesystemservice",
-      "nid": "wGobSSrBM4s"
-    }
-  ],
-  "samples_removed": [
-    {
-      "library": "libkernel_sys",
-      "nid": "V/DUYmkNleQ"
-    }
-  ],
+  "samples_changed": [],
+  "samples_removed": [],
   "schema_version": 1,
-  "source_sha": "d16cf11303072e2e59b4cf798950903904ad1c66"
+  "source_sha": "9b99ee920e94e77f566ab24e2b0f97033686c39d"
 }
