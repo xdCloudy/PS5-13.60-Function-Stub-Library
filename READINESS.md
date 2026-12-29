@@ -2,14 +2,14 @@
 
 **What is this?** An auditable export-name catalogue and AnyPS5 stub research tracker. An export record is **not** a working function, and the inventory is much larger than the eligible system-library stub backlog.
 
-**Last refresh:** 2026-12-28T22:31:25+00:00 · **AnyPS5 main:** [b107efc60d43](https://github.com/boykopovar/AnyPS5/commit/b107efc60d431f44e8b8fc2d0faa899fa83b02bf)
+**Last refresh:** 2026-12-29T07:11:48+00:00 · **AnyPS5 main:** [85cec7c5b20f](https://github.com/boykopovar/AnyPS5/commit/85cec7c5b20fe6fabdad06c929184003b0067f30)
 
 ## At a glance
 
 | Workstream | Progress | Meaning |
 |---|---:|---|
 | **Recovered names** | **47,085 / 314,038 (15.0%)** | Inventory rows with a published name, not necessarily an ABI signature |
-| **AnyPS5 main (live source matches)** | **19,720 library/NID identities** | Matching definitions already present in merged upstream source; not proof of runtime functionality |
+| **AnyPS5 main (live source matches)** | **19,709 library/NID identities** | Matching definitions already present in merged upstream source; not proof of runtime functionality |
 | **Qualified throwing-stub candidates** | **10,749 unique NIDs** | Current eligible research backlog, not implemented functions |
 | **Locally generated stubs** | **963 / 10,749 (9.0%)** | Historical snapshot of throwing placeholders, not live upstream coverage |
 
@@ -32,9 +32,9 @@
 | Locally generated throwing stubs (saved) | 963 | Not necessarily compiled or merged |
 | Statically prepared (saved) | 963 | Historical offline gates |
 | Fully validated (saved) | 0 | Historical build/runtime validation only |
-| **Present in AnyPS5 main source (live)** | **19,720** | Matched and rehashed library/NID/name in current upstream main; separate from qualified backlog |
-| With NotImplemented marker (live) | 9,781 | Source-level placeholder, not working behaviour |
-| With nonthrowing C ABI body (live) | 9,939 | No matching NotImplemented marker; **not** necessarily a tested implementation |
+| **Present in AnyPS5 main source (live)** | **19,709** | Matched and rehashed library/NID/name in current upstream main; separate from qualified backlog |
+| With NotImplemented marker (live) | 9,566 | Source-level placeholder, not working behaviour |
+| With nonthrowing C ABI body (live) | 10,143 | No matching NotImplemented marker; **not** necessarily a tested implementation |
 
 **Qualification correction:** the saved report listed 10,750, while the filtered count is 10,749 (difference +1 from saved). Separately, 7,119 named records need strict name/NID/status evidence review. These must not be silently promoted. The old `published to AnyPS5 = 0` is an **archived snapshot** and must not be treated as the current upstream count.
 
@@ -42,24 +42,24 @@
 
 | Evidence | Count | Meaning |
 |---|---:|---|
-| **Catalogued names present on merged AnyPS5 main** | **19,720 records / 19,713 unique NIDs** | **Live source evidence**, not the saved 0-counter |
-| Marked throwing/unimplemented | 9,781 | NotImplemented marker is visible in body |
-| Other nonthrowing source definitions | 9,939 | A source body exists; not necessarily correct, wired up or validated |
-| Qualified NIDs also in main source | 8,127 | Potential existing coverage |
+| **Catalogued names present on merged AnyPS5 main** | **19,709 records / 19,702 unique NIDs** | **Live source evidence**, not the saved 0-counter |
+| Marked throwing/unimplemented | 9,566 | NotImplemented marker is visible in body |
+| Other nonthrowing source definitions | 10,143 | A source body exists; not necessarily correct, wired up or validated |
+| Qualified NIDs also in main source | 8,116 | Potential existing coverage |
 | Additional qualified NIDs seen in open-PR additions | 2 | Possible reservations, not yet merged |
-| Qualified NIDs not observed by scans | 2,620 | **Not proof of no overlap** |
+| Qualified NIDs not observed by scans | 2,631 | **Not proof of no overlap** |
 
 ### Open PR coverage
 
-`█████████████████████░` **923 / 949 (97.3%)** current open PR heads indexed.
+`██████████████████████` **864 / 878 (98.4%)** current open PR heads indexed.
 
-**Partial:** 26 PR heads remain. Scheduled runs accumulate SHA-keyed observations.
-Cache hits: 677 · newly scanned: 246 · failed checks: 25.
+**Partial:** 14 PR heads remain. Scheduled runs accumulate SHA-keyed observations.
+Cache hits: 687 · newly scanned: 178 · failed checks: 14.
 **Before submitting a stub PR, still run a final exact overlap review against current main and all open PRs.**
 
 ## Automatically imported AnyPS5 source evidence
 
-**24,977** public source-name proposals are available in the [review queue](reports/upstream-source-candidates.jsonl); **100** correspond to unnamed identities already in this firmware catalogue.
+**25,777** public source-name proposals are available in the [review queue](reports/upstream-source-candidates.jsonl); **100** correspond to unnamed identities already in this firmware catalogue.
 
 The proposed name, NID and source location are searchable, but the name is **not independently verified against firmware**, nor are ABI or behaviour confirmed. Publication-filtered strings are not promoted. [NID-only review queue](reports/upstream-review-queue.jsonl).
 
@@ -81,7 +81,7 @@ Top 12 libraries sorted by assessed qualified records not seen in current main o
 | Library | Qualified pending records | Main matched names (all statuses) | Main pending overlaps | Open PR pending overlaps | Not observed pending |
 |---|---:|---:|---:|---:|---:|
 | libSceJsc | 2,951 | 558 | 313 | 0 | 2,638 |
-| libSceNKWebKit | 8,614 | 8,807 | 6,895 | 2 | 1,717 |
+| libSceNKWebKit | 8,614 | 8,796 | 6,884 | 2 | 1,728 |
 | libSceNpCommon | 782 | 444 | 89 | 0 | 693 |
 | libSceIcu | 72 | 35 | 30 | 0 | 42 |
 | libSceVideoOut | 133 | 166 | 111 | 0 | 22 |

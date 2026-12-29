@@ -1,19 +1,19 @@
 {
   "generated_from": {
-    "anyps5_main_commit": "b107efc60d431f44e8b8fc2d0faa899fa83b02bf",
+    "anyps5_main_commit": "85cec7c5b20fe6fabdad06c929184003b0067f30",
     "anyps5_open_prs": {
       "method": "Current PR heads cached by SHA with post-scan re-enumeration; missing/truncated patches, missing additions counts and GitHub's 3000-file cap fail closed. APS5_VABI and literal APS5_EXPORT identities are provisional reservations, not exhaustive symbol absence.",
-      "open_pr_cache_expired_or_closed": 296,
-      "open_pr_cached": 677,
+      "open_pr_cache_expired_or_closed": 236,
+      "open_pr_cached": 687,
       "open_pr_coverage_complete": false,
-      "open_pr_errors": 25,
-      "open_pr_newly_scanned": 246,
-      "open_pr_scanned": 923,
+      "open_pr_errors": 14,
+      "open_pr_newly_scanned": 178,
+      "open_pr_scanned": 864,
       "open_pr_snapshot_stable": false,
-      "open_pr_stale_heads_invalidated": 0,
+      "open_pr_stale_heads_invalidated": 1,
       "open_pr_symbol_coverage_complete": false,
-      "open_pr_total": 949,
-      "open_pr_unscanned": 26
+      "open_pr_total": 878,
+      "open_pr_unscanned": 14
     },
     "catalog_manifest_counts": {
       "firmware-13.60": 302338,
@@ -23,7 +23,7 @@
       "unresolved_or_withheld_names": 266953,
       "withheld_names": 2
     },
-    "generated_at_utc": "2026-12-28T22:31:25+00:00",
+    "generated_at_utc": "2026-12-29T07:11:48+00:00",
     "upstream_sync": "source-scanned"
   },
   "inventory": {
@@ -85,8 +85,8 @@
       "open_pr_added_matches": 2,
       "qualified_records": 8614,
       "records": 18939,
-      "upstream_main_catalogue_source_matches": 8807,
-      "upstream_main_source_matches": 6895,
+      "upstream_main_catalogue_source_matches": 8796,
+      "upstream_main_source_matches": 6884,
       "verified_names": 12110
     },
     {
@@ -7183,33 +7183,33 @@
   "schema_version": 1,
   "stubs": {
     "anyps5_main_existing_catalogue_records_covered": 7882,
-    "anyps5_main_nonthrowing_source_records_live": 9939,
-    "anyps5_main_nonthrowing_unique_nids_live": 9932,
-    "anyps5_main_throwing_marker_records_live": 9781,
-    "anyps5_main_throwing_unique_nids_live": 9781,
-    "anyps5_main_tracked_source_records_live": 19720,
-    "anyps5_main_tracked_unique_nids_live": 19713,
+    "anyps5_main_nonthrowing_source_records_live": 10143,
+    "anyps5_main_nonthrowing_unique_nids_live": 10136,
+    "anyps5_main_throwing_marker_records_live": 9566,
+    "anyps5_main_throwing_unique_nids_live": 9566,
+    "anyps5_main_tracked_source_records_live": 19709,
+    "anyps5_main_tracked_unique_nids_live": 19702,
     "auto_imported_catalog_matching_proposals": 100,
-    "auto_imported_public_source_name_proposals": 24977,
-    "external_source_evidence_records": 45037,
+    "auto_imported_public_source_name_proposals": 25777,
+    "external_source_evidence_records": 45777,
     "fully_validated_saved_snapshot": 0,
     "locally_generated_saved_snapshot": 963,
-    "main_nonthrowing_definition_record_matches": 3722,
-    "main_throwing_marker_record_matches": 4405,
-    "new_upstream_nid_candidates_for_review": 25359,
+    "main_nonthrowing_definition_record_matches": 3844,
+    "main_throwing_marker_record_matches": 4272,
+    "new_upstream_nid_candidates_for_review": 26110,
     "published_upstream_saved_snapshot": 0,
     "qualified_library_nid_records_recomputed": 13395,
     "qualified_records_outside_strict_rehash_gate": 1966,
-    "qualified_unique_nids_matched_in_main_source": 8127,
+    "qualified_unique_nids_matched_in_main_source": 8116,
     "qualified_unique_nids_matched_in_open_pr_additions": 2,
-    "qualified_unique_nids_not_matched_in_main_or_pr_scans": 2620,
+    "qualified_unique_nids_not_matched_in_main_or_pr_scans": 2631,
     "qualified_unique_nids_recomputed": 10749,
     "saved_qualified_unique_nids": 10750,
     "saved_vs_recomputed_delta": 1,
     "source_names_withheld_by_safety_filter": 79,
     "statically_prepared_saved_snapshot": 963,
     "strictly_rehashed_qualified_unique_nids": 9158,
-    "upstream_source_definitions_seen": 46391,
-    "verified_catalog_identity_main_source_matches": 19720
+    "upstream_source_definitions_seen": 47226,
+    "verified_catalog_identity_main_source_matches": 19709
   }
 }
