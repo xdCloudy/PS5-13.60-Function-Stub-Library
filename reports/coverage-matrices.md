@@ -2,7 +2,7 @@
 
 All figures come from the canonical inventory and generated source observations. A known function is not necessarily a working function.
 
-**Last refresh:** 2026-12-29T17:19:07+00:00 (scheduled polling, not instantaneous).
+**Last refresh:** 2026-12-29T23:42:17+00:00 (scheduled polling, not instantaneous).
 
 ## A. Discovery
 
@@ -27,7 +27,7 @@ All figures come from the canonical inventory and generated source observations.
 | SystemReactiveLinq | 26,351 | 0 | 0 | 0 | 0 | 0 | 26,351 |
 | mscorlib | 23,708 | 312 | 375 | 312 | 0 | 0 | 23,335 |
 | SystemCore | 19,731 | 0 | 0 | 0 | 0 | 0 | 19,731 |
-| libSceNKWebKit | 15,665 | 10,135 | 12,110 | 10,271 | 8,796 | 2 | 6,829 |
+| libSceNKWebKit | 15,665 | 10,135 | 12,110 | 10,271 | 8,796 | 0 | 6,829 |
 | ScePlayStationPUI | 17,872 | 0 | 0 | 0 | 0 | 0 | 17,872 |
 | ReactNativePUI | 10,924 | 0 | 0 | 0 | 0 | 0 | 10,924 |
 | System | 10,621 | 0 | 0 | 0 | 0 | 0 | 10,621 |
@@ -823,9 +823,9 @@ All figures come from the canonical inventory and generated source observations.
 | qualified unique nids | 10,749 | Source-backed or canonical classification |
 | strict qualified unique nids | 9,158 | Source-backed or canonical classification |
 | anyps5 main definition matches | 19,709 | Source-backed or canonical classification |
-| anyps5 throwing marker | 9,357 | Source-backed or canonical classification |
-| anyps5 nonthrowing body | 10,352 | Source-backed or canonical classification |
-| open pr qualified partial | 2 | Source-backed or canonical classification |
+| anyps5 throwing marker | 9,245 | Source-backed or canonical classification |
+| anyps5 nonthrowing body | 10,464 | Source-backed or canonical classification |
+| open pr qualified partial | 0 | Source-backed or canonical classification |
 | snapshot locally prepared stubs | 963 | Saved snapshot, not live |
 | snapshot fully validated stubs | 0 | Saved snapshot, not live |
 | build verified live | unknown | Not measured; never inferred from source bodies |
@@ -835,8 +835,8 @@ All figures come from the canonical inventory and generated source observations.
 
 ### AnyPS5 changes since the previous revision
 
-Previous SHA: 85cec7c5b20fe6fabdad06c929184003b0067f30
-Added identities: 120; removed: 2; changed source classifications: 272.
+Previous SHA: 7722da69be7424580ecc82323fe01d89176b0e2d
+Added identities: 36; removed: 1; changed source classifications: 152.
 These values do not verify implementation changes or runtime behaviour.
 
 ## D. Ownership classifications
@@ -903,14 +903,14 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Signal | Value |
 |---|---|
-| last refresh utc | 2026-12-29T17:19:07+00:00 |
-| pr scanned | 889 |
-| pr total | 917 |
+| last refresh utc | 2026-12-29T23:42:17+00:00 |
+| pr scanned | 879 |
+| pr total | 901 |
 | pr complete | 0 |
-| pr errors | 21 |
-| anyps5 symbol observations | 50,864 |
+| pr errors | 22 |
+| anyps5 symbol observations | 50,899 |
 | anyps5 declarations only | 149 |
-| anyps5 explicit alias records | 4,618 |
+| anyps5 explicit alias records | 4,617 |
 | anyps5 assembly definition records | 422 |
 | anyps5 export registration verified | unknown |
 | source 320 files | 275 |
@@ -921,7 +921,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | source 320 review items | 10,846 |
 | source 320 canonical auto changes | 0 |
 | source 320 statuses | {"already_indexed_and_named": 28312, "ownership_review_required": 4868, "withheld": 118} |
-| anyps5 public source proposals | 25,888 |
+| anyps5 public source proposals | 25,924 |
 | anyps5 withheld names | 79 |
 | overlap publication safe | 0 |
 
@@ -929,7 +929,6 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Observed at (UTC) | Indexed | Strictly verified names | AnyPS5 main source matches | Open PR heads scanned |
 |---|---:|---:|---:|---:|
-| 2026-12-23T10:05:08+00:00 | 314,038 | 39,966 | 19,731 | 972 |
 | 2026-12-23T19:01:42+00:00 | 314,038 | 39,966 | 19,731 | 952 |
 | 2026-12-24T01:31:03+00:00 | 314,038 | 39,966 | 19,731 | 936 |
 | 2026-12-24T10:26:52+00:00 | 314,038 | 39,966 | 19,731 | 853 |
@@ -949,6 +948,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | 2026-12-28T22:31:25+00:00 | 314,038 | 39,966 | 19,720 | 923 |
 | 2026-12-29T07:11:48+00:00 | 314,038 | 39,966 | 19,709 | 864 |
 | 2026-12-29T17:19:07+00:00 | 314,038 | 39,966 | 19,709 | 889 |
+| 2026-12-29T23:42:17+00:00 | 314,038 | 39,966 | 19,709 | 879 |
 
 ### Coverage denominators
 
