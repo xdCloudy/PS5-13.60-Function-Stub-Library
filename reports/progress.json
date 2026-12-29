@@ -1,19 +1,19 @@
 {
   "generated_from": {
-    "anyps5_main_commit": "85cec7c5b20fe6fabdad06c929184003b0067f30",
+    "anyps5_main_commit": "7722da69be7424580ecc82323fe01d89176b0e2d",
     "anyps5_open_prs": {
       "method": "Current PR heads cached by SHA with post-scan re-enumeration; missing/truncated patches, missing additions counts and GitHub's 3000-file cap fail closed. APS5_VABI and literal APS5_EXPORT identities are provisional reservations, not exhaustive symbol absence.",
-      "open_pr_cache_expired_or_closed": 236,
-      "open_pr_cached": 687,
+      "open_pr_cache_expired_or_closed": 172,
+      "open_pr_cached": 692,
       "open_pr_coverage_complete": false,
-      "open_pr_errors": 14,
-      "open_pr_newly_scanned": 178,
-      "open_pr_scanned": 864,
+      "open_pr_errors": 21,
+      "open_pr_newly_scanned": 198,
+      "open_pr_scanned": 889,
       "open_pr_snapshot_stable": false,
-      "open_pr_stale_heads_invalidated": 1,
+      "open_pr_stale_heads_invalidated": 8,
       "open_pr_symbol_coverage_complete": false,
-      "open_pr_total": 878,
-      "open_pr_unscanned": 14
+      "open_pr_total": 917,
+      "open_pr_unscanned": 28
     },
     "catalog_manifest_counts": {
       "firmware-13.60": 302338,
@@ -23,7 +23,7 @@
       "unresolved_or_withheld_names": 266953,
       "withheld_names": 2
     },
-    "generated_at_utc": "2026-12-29T07:11:48+00:00",
+    "generated_at_utc": "2026-12-29T17:19:07+00:00",
     "upstream_sync": "source-scanned"
   },
   "inventory": {
@@ -7183,20 +7183,20 @@
   "schema_version": 1,
   "stubs": {
     "anyps5_main_existing_catalogue_records_covered": 7882,
-    "anyps5_main_nonthrowing_source_records_live": 10143,
-    "anyps5_main_nonthrowing_unique_nids_live": 10136,
-    "anyps5_main_throwing_marker_records_live": 9566,
-    "anyps5_main_throwing_unique_nids_live": 9566,
+    "anyps5_main_nonthrowing_source_records_live": 10352,
+    "anyps5_main_nonthrowing_unique_nids_live": 10345,
+    "anyps5_main_throwing_marker_records_live": 9357,
+    "anyps5_main_throwing_unique_nids_live": 9357,
     "anyps5_main_tracked_source_records_live": 19709,
     "anyps5_main_tracked_unique_nids_live": 19702,
     "auto_imported_catalog_matching_proposals": 100,
-    "auto_imported_public_source_name_proposals": 25777,
-    "external_source_evidence_records": 45777,
+    "auto_imported_public_source_name_proposals": 25888,
+    "external_source_evidence_records": 45794,
     "fully_validated_saved_snapshot": 0,
     "locally_generated_saved_snapshot": 963,
-    "main_nonthrowing_definition_record_matches": 3844,
-    "main_throwing_marker_record_matches": 4272,
-    "new_upstream_nid_candidates_for_review": 26110,
+    "main_nonthrowing_definition_record_matches": 4026,
+    "main_throwing_marker_record_matches": 4090,
+    "new_upstream_nid_candidates_for_review": 26127,
     "published_upstream_saved_snapshot": 0,
     "qualified_library_nid_records_recomputed": 13395,
     "qualified_records_outside_strict_rehash_gate": 1966,
@@ -7209,7 +7209,7 @@
     "source_names_withheld_by_safety_filter": 79,
     "statically_prepared_saved_snapshot": 963,
     "strictly_rehashed_qualified_unique_nids": 9158,
-    "upstream_source_definitions_seen": 47226,
+    "upstream_source_definitions_seen": 47359,
     "verified_catalog_identity_main_source_matches": 19709
   }
 }
