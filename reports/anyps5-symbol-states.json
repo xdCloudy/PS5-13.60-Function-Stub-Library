@@ -4,7 +4,7 @@
   "explicit_export_alias_records": 4599,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 50970,
+  "observed_library_nid_records": 50989,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -13,8 +13,8 @@
     "libc": {
       "assembly_definition_unvalidated": 3,
       "declaration_without_visible_definition": 7,
-      "definition_nonthrowing_unvalidated": 2991,
-      "definition_throwing": 7,
+      "definition_nonthrowing_unvalidated": 2989,
+      "definition_throwing": 9,
       "explicit_alias_no_visible_definition": 12
     },
     "libcairo": {
@@ -30,7 +30,7 @@
       "explicit_alias_no_visible_definition": 61
     },
     "libcurl": {
-      "definition_nonthrowing_unvalidated": 141
+      "definition_nonthrowing_unvalidated": 150
     },
     "libfontconfig": {
       "definition_nonthrowing_unvalidated": 47,
@@ -47,7 +47,7 @@
     "libkernel": {
       "assembly_definition_unvalidated": 4,
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 1523,
+      "definition_nonthrowing_unvalidated": 1525,
       "definition_throwing": 20,
       "explicit_alias_no_visible_definition": 1
     },
@@ -446,7 +446,7 @@
       "definition_nonthrowing_unvalidated": 3
     },
     "libscefreetypeot": {
-      "definition_nonthrowing_unvalidated": 229,
+      "definition_nonthrowing_unvalidated": 230,
       "definition_throwing": 8,
       "explicit_alias_no_visible_definition": 145
     },
@@ -734,8 +734,8 @@
     "libscenkwebkit": {
       "assembly_definition_unvalidated": 413,
       "declaration_without_visible_definition": 13,
-      "definition_nonthrowing_unvalidated": 5778,
-      "definition_throwing": 5672,
+      "definition_nonthrowing_unvalidated": 5815,
+      "definition_throwing": 5642,
       "explicit_alias_no_visible_definition": 475
     },
     "libscenkwebkitrequirements": {
@@ -1402,12 +1402,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "50aede98104f28f5efe417b86ce18deba3dee0e8",
+  "source_sha": "7f2ecd36f523d9f9ebe6fa8b69e4c28424b49ba4",
   "states": {
     "assembly_definition_unvalidated": 421,
     "declaration_without_visible_definition": 150,
-    "definition_nonthrowing_unvalidated": 29330,
-    "definition_throwing": 16470,
+    "definition_nonthrowing_unvalidated": 29377,
+    "definition_throwing": 16442,
     "explicit_alias_no_visible_definition": 4599
   }
 }
