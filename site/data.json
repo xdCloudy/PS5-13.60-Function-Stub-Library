@@ -4,15 +4,15 @@
     "anyps5_declarations_only": 150,
     "anyps5_explicit_alias_records": 4599,
     "anyps5_export_registration_verified": null,
-    "anyps5_public_source_proposals": 26034,
-    "anyps5_symbol_observations": 50992,
+    "anyps5_public_source_proposals": 26038,
+    "anyps5_symbol_observations": 50996,
     "anyps5_withheld_names": 79,
-    "last_refresh_utc": "2026-12-31T23:39:17+00:00",
+    "last_refresh_utc": "2027-01-01T06:58:03+00:00",
     "overlap_publication_safe": false,
     "pr_complete": false,
     "pr_errors": 12,
-    "pr_scanned": 878,
-    "pr_total": 890,
+    "pr_scanned": 861,
+    "pr_total": 873,
     "source_320_canonical_auto_changes": 0,
     "source_320_conflicts_quarantined": 10728,
     "source_320_files": 275,
@@ -127,7 +127,7 @@
     "strictly_verified_names": 39966,
     "unnamed_or_withheld": 266953
   },
-  "generated_at_utc": "2026-12-31T23:39:17+00:00",
+  "generated_at_utc": "2027-01-01T06:58:03+00:00",
   "libraries": [
     {
       "anyps5_assembly_unvalidated": 0,
@@ -1152,7 +1152,7 @@
       "anyps5_explicit_alias_without_visible_definition": 1,
       "anyps5_main_definitions": 306,
       "anyps5_open_pr_matches_partial": 0,
-      "anyps5_source_nonthrowing_unvalidated": 1525,
+      "anyps5_source_nonthrowing_unvalidated": 1529,
       "anyps5_source_throwing": 20,
       "conflicted": 0,
       "firmware_13_60": 1511,
@@ -20794,48 +20794,46 @@
     "strict_qualified_unique_nids": 9158
   },
   "recent_changes": {
-    "added": 2,
+    "added": 4,
     "baseline_only": false,
     "changed_source_classifications": 1,
     "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-    "previous_source_sha": "6924726e8101f9ef3be1539fd9d091f8c43d04bf",
+    "previous_source_sha": "8afcbf17a794d0a55b25dff0554225c8ddc770d4",
     "removed": 0,
     "samples_added": [
       {
-        "library": "libscelibressl",
-        "nid": "hh5ch218X3I"
+        "library": "libkernel",
+        "nid": "40U2UCQG8R8"
       },
       {
-        "library": "libscelibressl",
-        "nid": "ktQVGApGuB4"
+        "library": "libkernel",
+        "nid": "bDpN1mRVZrg"
+      },
+      {
+        "library": "libkernel",
+        "nid": "jvHjnCLXJYo"
+      },
+      {
+        "library": "libkernel",
+        "nid": "r6pa4tSag6w"
       }
     ],
     "samples_changed": [
       {
         "library": "libscenkwebkit",
-        "nid": "87c5Woa1HE8"
+        "nid": "IcckxDBYql0"
       }
     ],
     "samples_removed": [],
     "schema_version": 1,
-    "source_sha": "8afcbf17a794d0a55b25dff0554225c8ddc770d4"
+    "source_sha": "b1c5a4391a876ec957cc45e8d0527cb091961405"
   },
   "schema_version": 1,
   "source_revisions": {
-    "anyps5_main": "8afcbf17a794d0a55b25dff0554225c8ddc770d4",
+    "anyps5_main": "b1c5a4391a876ec957cc45e8d0527cb091961405",
     "ps5_320": "b2a77c09cd71c01f34c790cfbe98c751a13262ad"
   },
   "trends": [
-    {
-      "anyps5_commit": "474030e58424fefdb65e5df9f3820810fbb4553c",
-      "anyps5_main_matches": 15662,
-      "indexed": 314038,
-      "observed_at_utc": "2026-10-31T16:55:08+00:00",
-      "open_pr_scanned": 1677,
-      "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
-      "qualified_unique_nids": 10749,
-      "strictly_verified_names": 39966
-    },
     {
       "anyps5_commit": "474030e58424fefdb65e5df9f3820810fbb4553c",
       "anyps5_main_matches": 15662,
@@ -22022,6 +22020,16 @@
       "indexed": 314038,
       "observed_at_utc": "2026-12-31T23:39:17+00:00",
       "open_pr_scanned": 878,
+      "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
+      "qualified_unique_nids": 10749,
+      "strictly_verified_names": 39966
+    },
+    {
+      "anyps5_commit": "b1c5a4391a876ec957cc45e8d0527cb091961405",
+      "anyps5_main_matches": 19709,
+      "indexed": 314038,
+      "observed_at_utc": "2027-01-01T06:58:03+00:00",
+      "open_pr_scanned": 861,
       "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
       "qualified_unique_nids": 10749,
       "strictly_verified_names": 39966

@@ -2,7 +2,7 @@
 
 All figures come from the canonical inventory and generated source observations. A known function is not necessarily a working function.
 
-**Last refresh:** 2026-12-31T23:39:17+00:00 (scheduled polling, not instantaneous).
+**Last refresh:** 2027-01-01T06:58:03+00:00 (scheduled polling, not instantaneous).
 
 ## A. Discovery
 
@@ -835,8 +835,8 @@ All figures come from the canonical inventory and generated source observations.
 
 ### AnyPS5 changes since the previous revision
 
-Previous SHA: 6924726e8101f9ef3be1539fd9d091f8c43d04bf
-Added identities: 2; removed: 0; changed source classifications: 1.
+Previous SHA: 8afcbf17a794d0a55b25dff0554225c8ddc770d4
+Added identities: 4; removed: 0; changed source classifications: 1.
 These values do not verify implementation changes or runtime behaviour.
 
 ## D. Ownership classifications
@@ -903,12 +903,12 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Signal | Value |
 |---|---|
-| last refresh utc | 2026-12-31T23:39:17+00:00 |
-| pr scanned | 878 |
-| pr total | 890 |
+| last refresh utc | 2027-01-01T06:58:03+00:00 |
+| pr scanned | 861 |
+| pr total | 873 |
 | pr complete | 0 |
 | pr errors | 12 |
-| anyps5 symbol observations | 50,992 |
+| anyps5 symbol observations | 50,996 |
 | anyps5 declarations only | 150 |
 | anyps5 explicit alias records | 4,599 |
 | anyps5 assembly definition records | 422 |
@@ -921,7 +921,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | source 320 review items | 10,846 |
 | source 320 canonical auto changes | 0 |
 | source 320 statuses | {"already_indexed_and_named": 28312, "ownership_review_required": 4868, "withheld": 118} |
-| anyps5 public source proposals | 26,034 |
+| anyps5 public source proposals | 26,038 |
 | anyps5 withheld names | 79 |
 | overlap publication safe | 0 |
 
@@ -929,7 +929,6 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 
 | Observed at (UTC) | Indexed | Strictly verified names | AnyPS5 main source matches | Open PR heads scanned |
 |---|---:|---:|---:|---:|
-| 2026-12-25T18:45:20+00:00 | 314,038 | 39,966 | 19,721 | 738 |
 | 2026-12-26T01:13:34+00:00 | 314,038 | 39,966 | 19,721 | 747 |
 | 2026-12-26T10:03:26+00:00 | 314,038 | 39,966 | 19,721 | 780 |
 | 2026-12-26T17:42:38+00:00 | 314,038 | 39,966 | 19,721 | 915 |
@@ -949,6 +948,7 @@ Heuristic: remaining assessed qualified records in known system/placeholder scop
 | 2026-12-31T06:26:11+00:00 | 314,038 | 39,966 | 19,709 | 885 |
 | 2026-12-31T17:15:28+00:00 | 314,038 | 39,966 | 19,709 | 870 |
 | 2026-12-31T23:39:17+00:00 | 314,038 | 39,966 | 19,709 | 878 |
+| 2027-01-01T06:58:03+00:00 | 314,038 | 39,966 | 19,709 | 861 |
 
 ### Coverage denominators
 

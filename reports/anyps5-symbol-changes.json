@@ -1,27 +1,35 @@
 {
-  "added": 2,
+  "added": 4,
   "baseline_only": false,
   "changed_source_classifications": 1,
   "note": "These are source-level identity or status changes only; function bodies, runtime behaviour and ABI correctness are not compared.",
-  "previous_source_sha": "6924726e8101f9ef3be1539fd9d091f8c43d04bf",
+  "previous_source_sha": "8afcbf17a794d0a55b25dff0554225c8ddc770d4",
   "removed": 0,
   "samples_added": [
     {
-      "library": "libscelibressl",
-      "nid": "hh5ch218X3I"
+      "library": "libkernel",
+      "nid": "40U2UCQG8R8"
     },
     {
-      "library": "libscelibressl",
-      "nid": "ktQVGApGuB4"
+      "library": "libkernel",
+      "nid": "bDpN1mRVZrg"
+    },
+    {
+      "library": "libkernel",
+      "nid": "jvHjnCLXJYo"
+    },
+    {
+      "library": "libkernel",
+      "nid": "r6pa4tSag6w"
     }
   ],
   "samples_changed": [
     {
       "library": "libscenkwebkit",
-      "nid": "87c5Woa1HE8"
+      "nid": "IcckxDBYql0"
     }
   ],
   "samples_removed": [],
   "schema_version": 1,
-  "source_sha": "8afcbf17a794d0a55b25dff0554225c8ddc770d4"
+  "source_sha": "b1c5a4391a876ec957cc45e8d0527cb091961405"
 }
