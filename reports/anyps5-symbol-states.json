@@ -4,7 +4,7 @@
   "explicit_export_alias_records": 4599,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 50996,
+  "observed_library_nid_records": 51028,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -13,8 +13,8 @@
     "libc": {
       "assembly_definition_unvalidated": 3,
       "declaration_without_visible_definition": 7,
-      "definition_nonthrowing_unvalidated": 2989,
-      "definition_throwing": 9,
+      "definition_nonthrowing_unvalidated": 2992,
+      "definition_throwing": 6,
       "explicit_alias_no_visible_definition": 12
     },
     "libcairo": {
@@ -524,8 +524,8 @@
       "definition_throwing": 10
     },
     "libscehttp2": {
-      "definition_nonthrowing_unvalidated": 52,
-      "definition_throwing": 20
+      "definition_nonthrowing_unvalidated": 51,
+      "definition_throwing": 21
     },
     "libscehttpcache": {
       "definition_nonthrowing_unvalidated": 23,
@@ -625,8 +625,8 @@
       "explicit_alias_no_visible_definition": 358
     },
     "libscelibressl": {
-      "definition_nonthrowing_unvalidated": 495,
-      "definition_throwing": 85
+      "definition_nonthrowing_unvalidated": 498,
+      "definition_throwing": 83
     },
     "libscelibressl3": {
       "definition_nonthrowing_unvalidated": 522,
@@ -700,8 +700,8 @@
       "explicit_alias_no_visible_definition": 1
     },
     "libscenet": {
-      "definition_nonthrowing_unvalidated": 115,
-      "definition_throwing": 119,
+      "definition_nonthrowing_unvalidated": 116,
+      "definition_throwing": 118,
       "explicit_alias_no_visible_definition": 8
     },
     "libscenetctl": {
@@ -721,7 +721,7 @@
     },
     "libscengs2.native": {
       "declaration_without_visible_definition": 5,
-      "definition_nonthrowing_unvalidated": 160,
+      "definition_nonthrowing_unvalidated": 161,
       "definition_throwing": 8
     },
     "libscenkweb": {
@@ -733,9 +733,9 @@
     },
     "libscenkwebkit": {
       "assembly_definition_unvalidated": 413,
-      "declaration_without_visible_definition": 13,
-      "definition_nonthrowing_unvalidated": 5841,
-      "definition_throwing": 5616,
+      "declaration_without_visible_definition": 28,
+      "definition_nonthrowing_unvalidated": 5865,
+      "definition_throwing": 5607,
       "explicit_alias_no_visible_definition": 475
     },
     "libscenkwebkitrequirements": {
@@ -1264,8 +1264,8 @@
     },
     "libscevideoout": {
       "declaration_without_visible_definition": 6,
-      "definition_nonthrowing_unvalidated": 84,
-      "definition_throwing": 206,
+      "definition_nonthrowing_unvalidated": 85,
+      "definition_throwing": 205,
       "explicit_alias_no_visible_definition": 64
     },
     "libscevideooutsecondary": {
@@ -1402,12 +1402,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "b1c5a4391a876ec957cc45e8d0527cb091961405",
+  "source_sha": "04bf91aeb9c265c6f00f3cd2e366c6049fe7714a",
   "states": {
     "assembly_definition_unvalidated": 421,
-    "declaration_without_visible_definition": 150,
-    "definition_nonthrowing_unvalidated": 29423,
-    "definition_throwing": 16403,
+    "declaration_without_visible_definition": 165,
+    "definition_nonthrowing_unvalidated": 29455,
+    "definition_throwing": 16388,
     "explicit_alias_no_visible_definition": 4599
   }
 }

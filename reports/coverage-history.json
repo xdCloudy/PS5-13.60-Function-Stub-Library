@@ -1,15 +1,5 @@
 [
   {
-    "anyps5_commit": "474030e58424fefdb65e5df9f3820810fbb4553c",
-    "anyps5_main_matches": 15662,
-    "indexed": 314038,
-    "observed_at_utc": "2026-10-31T17:16:26+00:00",
-    "open_pr_scanned": 1687,
-    "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
-    "qualified_unique_nids": 10749,
-    "strictly_verified_names": 39966
-  },
-  {
     "anyps5_commit": "6190e0efeb2e686e763a00518547b593f23ff163",
     "anyps5_main_matches": 15661,
     "indexed": 314038,
@@ -1195,6 +1185,16 @@
     "indexed": 314038,
     "observed_at_utc": "2027-01-01T06:58:03+00:00",
     "open_pr_scanned": 861,
+    "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
+    "qualified_unique_nids": 10749,
+    "strictly_verified_names": 39966
+  },
+  {
+    "anyps5_commit": "04bf91aeb9c265c6f00f3cd2e366c6049fe7714a",
+    "anyps5_main_matches": 19709,
+    "indexed": 314038,
+    "observed_at_utc": "2027-01-01T17:28:17+00:00",
+    "open_pr_scanned": 846,
     "ps5_320_commit": "b2a77c09cd71c01f34c790cfbe98c751a13262ad",
     "qualified_unique_nids": 10749,
     "strictly_verified_names": 39966
