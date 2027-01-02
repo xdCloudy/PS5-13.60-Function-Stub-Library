@@ -4,7 +4,7 @@
   "explicit_export_alias_records": 4599,
   "export_registration_verified": null,
   "note": "Definitions, declarations and build-file presence are distinct observations. No link-time export-registration, ABI or runtime verification is claimed.",
-  "observed_library_nid_records": 51040,
+  "observed_library_nid_records": 51046,
   "per_library": {
     "libaacs": {
       "definition_throwing": 264,
@@ -424,7 +424,7 @@
       "definition_nonthrowing_unvalidated": 45
     },
     "libscefontgs": {
-      "definition_nonthrowing_unvalidated": 9,
+      "definition_nonthrowing_unvalidated": 15,
       "definition_throwing": 1
     },
     "libscefontgs.native": {
@@ -733,8 +733,8 @@
     "libscenkwebkit": {
       "assembly_definition_unvalidated": 413,
       "declaration_without_visible_definition": 28,
-      "definition_nonthrowing_unvalidated": 5910,
-      "definition_throwing": 5573,
+      "definition_nonthrowing_unvalidated": 5914,
+      "definition_throwing": 5569,
       "explicit_alias_no_visible_definition": 475
     },
     "libscenkwebkitrequirements": {
@@ -1401,12 +1401,12 @@
   },
   "runtime_validated": null,
   "scanner_version": 4,
-  "source_sha": "79da03e14fe3d927c039c80de5615af3a5ca2868",
+  "source_sha": "f910775417092a8959303eeb34724122217fde22",
   "states": {
     "assembly_definition_unvalidated": 421,
     "declaration_without_visible_definition": 165,
-    "definition_nonthrowing_unvalidated": 29503,
-    "definition_throwing": 16352,
+    "definition_nonthrowing_unvalidated": 29513,
+    "definition_throwing": 16348,
     "explicit_alias_no_visible_definition": 4599
   }
 }
